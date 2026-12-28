@@ -1,0 +1,134 @@
+[
+  {
+    "id": "S001",
+    "title": "Arthur William Townsend — First World War service record",
+    "file": "assets/documents/S001-arthur-william-townsend-wwi-naa.pdf",
+    "people": [
+      "P001"
+    ],
+    "type": "National Archives of Australia · B2455 · Service No. 194",
+    "citation": "National Archives of Australia, series B2455, service record of Arthur William Townsend, service no. 194.",
+    "external_url": ""
+  },
+  {
+    "id": "S002",
+    "title": "James Peter McGuire — First World War service record",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "National Archives of Australia · B2455 · Service No. 639",
+    "citation": "National Archives of Australia, series B2455, service record of James Peter McGuire, service no. 639.",
+    "external_url": ""
+  },
+  {
+    "id": "S003",
+    "title": "James Peter McGuire — AIF embarkation roll",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "Australian War Memorial · Collection R2018275",
+    "citation": "Australian War Memorial, Embarkation Roll, James Peter McGuire, collection R2018275.",
+    "external_url": "https://www.awm.gov.au/collection/R2018275"
+  },
+  {
+    "id": "S004",
+    "title": "James Peter McGuire — Roll of Honour",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "Australian War Memorial · Collection R1651642",
+    "citation": "Australian War Memorial, Roll of Honour, James Peter McGuire, collection R1651642.",
+    "external_url": "https://www.awm.gov.au/collection/R1651642"
+  },
+  {
+    "id": "S005",
+    "title": "The Queenslander — 84th Expeditionary Force Number, page 23",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "The Queenslander · 3 June 1916 · 84th Expeditionary Force Number · p. 23",
+    "citation": "The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23. Portrait captioned J. McGuire; identified by the family as James Peter McGuire I, Service No. 639.",
+    "external_url": ""
+  },
+  {
+    "id": "S006",
+    "title": "The Queenslander — 98th Expeditionary Force Number, page 22",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "The Queenslander · 16 September 1916 · 98th Expeditionary Force Number · p. 22",
+    "citation": "The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22. Portrait captioned J. McGuire; identified by the family as James Peter McGuire I, Service No. 639.",
+    "external_url": ""
+  },
+  {
+    "id": "S007",
+    "title": "Francis Kitchener Townsend — Second World War service record",
+    "file": "assets/documents/S007-francis-kitchener-townsend-wwii-naa.pdf",
+    "people": [
+      "P004"
+    ],
+    "type": "National Archives of Australia · B883 · NX47932 · Barcode 4635177",
+    "citation": "National Archives of Australia, series B883, control symbol NX47932, barcode 4635177, Francis Kitchener Townsend.",
+    "external_url": ""
+  },
+  {
+    "id": "S008",
+    "title": "James Peter McGuire I — portrait, 3 June 1916",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "Portrait reproduced from The Queenslander; identified by the family as James Peter McGuire I",
+    "citation": "Portrait from The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23.",
+    "external_url": ""
+  },
+  {
+    "id": "S009",
+    "title": "James Peter McGuire I — portrait, 16 September 1916",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "Portrait reproduced from The Queenslander; identified by the family as James Peter McGuire I",
+    "citation": "Portrait from The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22.",
+    "external_url": ""
+  },
+  {
+    "id": "S010",
+    "title": "James Peter McGuire — Second World War nominal-roll certificate",
+    "file": "",
+    "people": [
+      "P003"
+    ],
+    "type": "Australian WWII Nominal Roll certificate",
+    "citation": "Australian WWII Nominal Roll certificate for James Peter McGuire, service no. NX147243.",
+    "external_url": ""
+  },
+  {
+    "id": "S011",
+    "title": "Owen Patrick McGuire — Second World War nominal-roll certificate",
+    "file": "",
+    "people": [
+      "P005"
+    ],
+    "type": "Australian WWII Nominal Roll certificate",
+    "citation": "Australian WWII Nominal Roll certificate for Owen Patrick McGuire, service no. NX73310.",
+    "external_url": ""
+  },
+  {
+    "id": "S012",
+    "title": "Francis Kitchener Townsend — Second World War nominal-roll certificate",
+    "file": "",
+    "people": [
+      "P004"
+    ],
+    "type": "Australian WWII Nominal Roll certificate",
+    "citation": "Australian WWII Nominal Roll certificate for Francis Kitchener Townsend, service no. NX47932.",
+    "external_url": ""
+  }
+]
