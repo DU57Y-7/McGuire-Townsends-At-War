@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.7 — 29 December 2026
+- Repaired the Sources tab using delegated click handling, explicit panel visibility and deep-link-aware tab state; added cache-busting for app and stylesheet.
+- Changed the family profile display name to Ida Ellen (Nel) Townsend.
+- Replaced the WWI Victory Medal ribbon with the Allied Victory Medal ribbon-bar SVG, representing the common official ribbon used by the British-issued medal awarded to Australians.
+- Standardised ribbon-bar dimensions and spacing so every bar is the same size, separated by a clear 4px gap.
+
+
 ## v1.6 — 29 December 2026
 - Moved the source register into its own tab, hidden until Sources is selected.
 - Added filters for person, war and document type.

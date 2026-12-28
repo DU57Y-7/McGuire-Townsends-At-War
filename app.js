@@ -129,13 +129,23 @@
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && dialog.classList.contains('is-open')) closeProfile();
   });
-  tabs.forEach(tab => tab.addEventListener('click', () => {
+  document.addEventListener('click', event => {
+    const tab = event.target.closest('[data-view]');
+    if (!tab) return;
     const view = tab.dataset.view;
-    tabs.forEach(item => { const active = item === tab; item.classList.toggle('is-active', active); item.setAttribute('aria-pressed', String(active)); });
-    panels.forEach(panel => { panel.hidden = panel.dataset.panel !== view; });
+    tabs.forEach(item => {
+      const active = item === tab;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    panels.forEach(panel => {
+      const active = panel.dataset.panel === view;
+      panel.hidden = !active;
+      panel.style.display = active ? 'block' : 'none';
+    });
     history.replaceState(null, '', view === 'sources' ? '#sources' : '#people');
     window.scrollTo({top:0,behavior:'smooth'});
-  }));
+  });
   search.addEventListener('input', renderPeople);
   sourcePersonFilter.addEventListener('change', renderSources);
   sourceWarFilter.addEventListener('change', renderSources);
@@ -149,5 +159,24 @@
   sourceTypeFilter.innerHTML += [...new Set(SOURCES.map(s => s.document_type).filter(Boolean))].sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
   renderPeople();
   renderSources();
+  if (location.hash === '#sources' || location.hash === '#people') {
+    const view = location.hash.slice(1);
+    tabs.forEach(tab => {
+      const active = tab.dataset.view === view;
+      tab.classList.toggle('is-active', active);
+      tab.setAttribute('aria-pressed', String(active));
+    });
+    panels.forEach(panel => {
+      const active = panel.dataset.panel === view;
+      panel.hidden = !active;
+      panel.style.display = active ? 'block' : 'none';
+    });
+  } else {
+    panels.forEach(panel => {
+      const active = panel.dataset.panel === 'people';
+      panel.hidden = !active;
+      panel.style.display = active ? 'block' : 'none';
+    });
+  }
   if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));
 })();
