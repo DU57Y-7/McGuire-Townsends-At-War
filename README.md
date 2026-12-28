@@ -1,6 +1,6 @@
 # McGuire–Townsends at War
 
-**Archive release: v1.4**
+**Archive release: v1.5**
 
 Static family military-history archive and research workspace, designed for GitHub Pages.
 
@@ -12,14 +12,14 @@ Static family military-history archive and research workspace, designed for GitH
 - `assets/documents/` — service records and documentary copies.
 - `assets/newspaper/` — newspaper page scans.
 - `assets/portraits/` — portrait scans and extracts.
-- `assets/ribbons/` — ribbon-bar images.
+- Ribbon-bar SVGs are sourced from Wikimedia Commons and linked directly from the award catalogue; source and licence details are available on each Commons file page.
 - `assets/brand/` — poppy-and-gold insignia.
 - `CHANGELOG.md` — release notes.
 
 A source can be linked to multiple people. Keep one source record and list all relevant person IDs in its `people` array.
 
 ## Permanent identifiers
-People use P001, P002, etc.; sources use S001, S002, etc. IDs are permanent and independent of book chapter order. Distinct people with the same name retain separate IDs and service numbers.
+People use P001, P002, etc.; sources use S001, S002, etc. IDs are permanent and independent of book chapter order. Distinct people with the same name retain separate IDs and service numbers. In source-register references only, the two James Peter McGuires are labelled I (WWI, Service No. 639) and II (WWII, NX147243); their profile names remain unchanged.
 
 ## Identity and relationship decisions
 - P002 is James Peter McGuire I, WWI, Service No. 639.
