@@ -1,0 +1,131 @@
+(() => {
+  const grid = document.getElementById('peopleGrid');
+  const sourceList = document.getElementById('sourcesList');
+  const dialog = document.getElementById('profileDialog');
+  const profileContent = document.getElementById('profileContent');
+  const search = document.getElementById('searchPeople');
+  const filter = document.getElementById('conflictFilter');
+  const count = document.getElementById('peopleCount');
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const sourceById = id => SOURCES.find(s => s.id === id);
+
+  function renderPeople() {
+    const q = search.value.trim().toLowerCase();
+    const f = filter.value;
+    const found = PEOPLE.filter(p => (!f || p.conflict === f) &&
+      [p.name,p.id,p.service_number,p.relationship,p.branch].join(' ').toLowerCase().includes(q));
+    count.textContent = `${found.length} ${found.length === 1 ? 'person' : 'people'}`;
+    grid.innerHTML = found.map(p => `
+      <a class="person-card" href="#person-${encodeURIComponent(p.id)}" data-person="${esc(p.id)}">
+        <div class="card-top"><span class="person-id">${esc(p.id)}</span><span class="service-era">${p.conflict === 'WWI' ? '1914—1918' : p.conflict === 'WWII' ? '1939—1945' : 'FAMILY'}</span></div>
+        <h3>${esc(p.name)}</h3>
+        <p class="card-number">${esc(p.service_number)}</p>
+        <div class="card-bottom"><span>${esc(p.relationship)}</span><span class="card-arrow">↗</span></div>
+      </a>`).join('') || '<div class="empty-state">No matching people found.</div>';
+  }
+
+  function renderSources() {
+    sourceList.innerHTML = SOURCES.map(s => {
+      const names = s.people.map(id => PEOPLE.find(p => p.id === id)?.name).filter(Boolean);
+      const isPdf = /\.pdf($|\?)/i.test(s.file);
+      return `<article class="source-row">
+        <span class="source-ref">${esc(s.id)}</span>
+        <div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.type)}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small></div>
+        <div class="source-actions"><a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View source'} <span>↗</span></a>${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">AWM catalogue ↗</a>` : ''}</div>
+      </article>`;
+    }).join('');
+  }
+
+  function awardDisplay(p) {
+    return (p.ribbons || []).map(([name, key]) => ({name, award: AWARDS[key]}));
+  }
+
+  function openProfile(id) {
+    const p = PEOPLE.find(person => person.id === id);
+    if (!p) return;
+    const linked = SOURCES.filter(s => (p.sources || []).includes(s.id));
+    const awardList = awardDisplay(p);
+    const awardRows = awardList.map(item => `<li>${item.award?.url
+      ? `<a href="${esc(item.award.url)}" target="_blank" rel="noopener">${esc(item.name)}<span>↗</span></a>`
+      : `<span>${esc(item.name)}</span>`}</li>`).join('');
+
+    const ribbonItems = (p.ribbon_assets || []).map((asset, i) => {
+      const item = awardList[i];
+      if (!item) return '';
+      const href = item.award?.url || '#';
+      return `<a class="ribbon-link" href="${esc(href)}" ${href !== '#' ? 'target="_blank" rel="noopener"' : ''} title="${esc(item.name)}" aria-label="Open ${esc(item.name)} award information">
+        <img src="assets/ribbons/${esc(asset)}.png" alt="${esc(item.name)} ribbon" loading="lazy">
+      </a>`;
+    }).filter(Boolean);
+
+    // Mounted display: each row has four bars; the shorter top row is centred.
+    const rows = [];
+    if (ribbonItems.length) {
+      const firstRowSize = ribbonItems.length % 4 || 4;
+      rows.push(ribbonItems.slice(0, firstRowSize));
+      for (let i = firstRowSize; i < ribbonItems.length; i += 4) rows.push(ribbonItems.slice(i, i + 4));
+    }
+    const rack = rows.map(row => `<div class="ribbon-row">${row.join('')}</div>`).join('');
+    const details = [
+      ['Service number', p.service_number], ['Conflict', p.conflict === 'WWI' ? 'First World War' : p.conflict === 'WWII' ? 'Second World War' : 'Family profile'],
+      ['Relation to James Peter & Ida Ellen McGuire', p.relationship], ['Family branch', p.branch], ['Archive ID', p.id]
+    ];
+    if (p.formal_name) details.splice(1, 0, ['Formal name in some records', p.formal_name]);
+    profileContent.innerHTML = `
+      <div class="profile-kicker">${esc(p.branch)} FAMILY · ${esc(p.conflict === 'FAMILY' ? 'FAMILY PROFILE' : p.conflict)}</div>
+      <h2 id="profileName">${esc(p.name)}</h2>
+      <p class="profile-subtitle">${esc(p.relationship)} <span>·</span> ${esc(p.service_number)}</p>
+      <div class="profile-columns">
+        <div class="profile-main">
+          <section class="profile-card"><p class="eyebrow">BIOGRAPHY</p><p class="biography">${esc(p.summary)}</p>
+            <dl class="detail-list">${details.map(([k,v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+          </section>
+          ${(p.photos || []).length ? `<section class="profile-card"><div class="block-heading"><p class="eyebrow">PHOTOGRAPHIC RECORD</p><h3>Portraits under review</h3></div><div class="photo-gallery">${p.photos.map(photo => `<a href="${esc(photo.file)}" target="_blank" rel="noopener"><img src="${esc(photo.file)}" alt="${esc(photo.caption)}"><p>${esc(photo.caption)} · ${esc(photo.source)}</p></a>`).join('')}</div>${p.photo_note ? `<p class="photo-note">${esc(p.photo_note)}</p>` : ''}</section>` : ''}
+          <section class="profile-card"><div class="block-heading"><p class="eyebrow">DOCUMENTARY RECORD</p><h3>Sources</h3></div>
+            ${linked.length ? linked.map(s => `<a class="profile-source" href="${esc(s.file)}" target="_blank" rel="noopener"><span class="source-ref">${esc(s.id)}</span><span><b>${esc(s.title)}</b><small>${esc(s.type)}</small><small>${esc(s.citation || '')}</small></span><span class="out-arrow">↗</span></a>`).join('') : '<p class="muted">No source documents are currently linked.</p>'}
+          </section>
+        </div>
+        ${awardList.length ? `<div class="profile-side">
+          <section class="awards-card"><div class="awards-head"><div><p class="eyebrow">SERVICE HONOURS</p><h3>Awards</h3></div></div>
+            <ol class="award-list">${awardList.map(item=>`<li>${item.award?.url ? `<a href="${esc(item.award.url)}" target="_blank" rel="noopener">${esc(item.name)}<span>↗</span></a>` : esc(item.name)}</li>`).join('')}</ol>
+            <div class="ribbon-caption">RIBBON DISPLAY</div><div class="ribbon-rack">${rack}</div>
+          </section>
+        </div>` : ''}
+      </div>`;
+    dialog.classList.add('is-open');
+    dialog.setAttribute('aria-hidden','false');
+    document.body.classList.add('dialog-open');
+    document.querySelector('.dialog-close').focus();
+  }
+
+  function closeProfile() {
+    dialog.classList.remove('is-open');
+    dialog.setAttribute('aria-hidden','true');
+    document.body.classList.remove('dialog-open');
+    if (location.hash.startsWith('#person-')) history.replaceState(null,'', '#people');
+  }
+
+  grid.addEventListener('click', event => {
+    const link = event.target.closest('[data-person]');
+    if (!link) return;
+    event.preventDefault();
+    const id = link.dataset.person;
+    history.replaceState(null, '', `#person-${encodeURIComponent(id)}`);
+    openProfile(id);
+  });
+  document.addEventListener('click', event => {
+    if (event.target.closest('[data-close]')) closeProfile();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && dialog.classList.contains('is-open')) closeProfile();
+  });
+  search.addEventListener('input', renderPeople);
+  filter.addEventListener('change', renderPeople);
+  window.addEventListener('hashchange', () => {
+    if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));
+  });
+
+  renderPeople();
+  renderSources();
+  if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));
+})();

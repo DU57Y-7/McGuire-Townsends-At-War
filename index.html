@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#26392f">
+<meta name="description" content="The McGuire–Townsend family military history archive.">
+<title>McGuire–Townsends at War</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="McGuire–Townsends at War home">
+    <img class="brand-mark" src="assets/brand/poppy-insignia.png" alt=""><span class="brand-name">McGuire–Townsends <small>AT WAR</small></span>
+  </a>
+  <nav aria-label="Main navigation"><a href="#people">People</a><a href="#sources">Sources</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">A FAMILY MILITARY ARCHIVE</p>
+      <h1>McGuire–Townsends<br><em>at War</em></h1>
+      <p class="hero-intro">Remembering the family members who served. Exploring the lives behind the service numbers, honours and original records.</p>
+      <a class="hero-link" href="#people">Explore the people <span>↓</span></a>
+    </div>
+    <div class="hero-mark" aria-hidden="true"><img src="assets/brand/poppy-insignia.png" alt=""></div>
+  </section>
+
+  <section class="section people-section" id="people">
+    <div class="section-heading">
+      <div><p class="eyebrow">THE SERVICE RECORD</p><h2>People</h2></div>
+      <p>Browse the family members and open a profile for their history, awards and source documents.</p>
+    </div>
+    <div class="toolbar">
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchPeople" type="search" placeholder="Search a name or service number" autocomplete="off"></label>
+      <select id="conflictFilter" aria-label="Filter by conflict"><option value="">All service</option><option value="WWI">First World War</option><option value="WWII">Second World War</option><option value="FAMILY">Family</option></select>
+      <span id="peopleCount" class="result-count"></span>
+    </div>
+    <div id="peopleGrid" class="people-grid" aria-live="polite"></div>
+  </section>
+
+  <section class="source-section" id="sources">
+    <div class="section-heading">
+      <div><p class="eyebrow">THE DOCUMENTARY RECORD</p><h2>Sources</h2></div>
+      <p>Every source has a permanent reference. A document can be connected to more than one person.</p>
+    </div>
+    <div id="sourcesList" class="sources-list"></div>
+  </section>
+</main>
+<footer><a href="#top">McGuire–Townsends at War</a><span>Family military archive</span></footer>
+
+<div id="profileDialog" class="dialog" aria-hidden="true">
+  <div class="dialog-backdrop" data-close></div>
+  <section class="dialog-panel" role="dialog" aria-modal="true" aria-labelledby="profileName">
+    <button class="dialog-close" type="button" aria-label="Close profile" data-close>×</button>
+    <div id="profileContent"></div>
+  </section>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
