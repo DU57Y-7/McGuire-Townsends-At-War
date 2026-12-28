@@ -12,7 +12,7 @@
   },
   {
     "id": "S002",
-    "title": "James Peter McGuire — First World War service record",
+    "title": "James Peter McGuire I — First World War service record",
     "file": "",
     "people": [
       "P002"
@@ -23,7 +23,7 @@
   },
   {
     "id": "S003",
-    "title": "James Peter McGuire — AIF embarkation roll",
+    "title": "James Peter McGuire I — AIF embarkation roll",
     "file": "",
     "people": [
       "P002"
@@ -34,7 +34,7 @@
   },
   {
     "id": "S004",
-    "title": "James Peter McGuire — Roll of Honour",
+    "title": "James Peter McGuire I — Roll of Honour",
     "file": "",
     "people": [
       "P002"
@@ -68,7 +68,7 @@
   {
     "id": "S007",
     "title": "Francis Kitchener Townsend — Second World War service record",
-    "file": "assets/documents/S007-francis-kitchener-townsend-wwii-naa.pdf",
+    "file": "assets/documents/francis-kitchener-townsend-wwii.pdf",
     "people": [
       "P004"
     ],
@@ -100,8 +100,8 @@
   },
   {
     "id": "S010",
-    "title": "James Peter McGuire — Second World War nominal-roll certificate",
-    "file": "",
+    "title": "James Peter McGuire II — Second World War nominal-roll certificate",
+    "file": "assets/documents/james-peter-mcguire-wwii.pdf",
     "people": [
       "P003"
     ],
@@ -112,7 +112,7 @@
   {
     "id": "S011",
     "title": "Owen Patrick McGuire — Second World War nominal-roll certificate",
-    "file": "",
+    "file": "assets/documents/owen-patrick-mcguire-wwii.pdf",
     "people": [
       "P005"
     ],

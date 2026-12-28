@@ -66,19 +66,7 @@
       "wwi-james-bwm",
       "wwi-james-victory"
     ],
-    "photos": [
-      {
-        "file": "assets/portraits/S008-j-mcguire-portrait-candidate-1.jpg",
-        "caption": "James Peter McGuire I, The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23.",
-        "source": "S005"
-      },
-      {
-        "file": "assets/portraits/S009-j-mcguire-portrait-candidate-2.jpg",
-        "caption": "James Peter McGuire I, The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22.",
-        "source": "S006"
-      }
-    ],
-    "photo_note": "Both portraits are identified by the family as James Peter McGuire I (First World War, Service No. 639)."
+    "reference_name": "James Peter McGuire I"
   },
   {
     "id": "P003",
@@ -114,7 +102,8 @@
       "wwii-james-2",
       "wwii-james-3",
       "wwii-james-4"
-    ]
+    ],
+    "reference_name": "James Peter McGuire II"
   },
   {
     "id": "P004",

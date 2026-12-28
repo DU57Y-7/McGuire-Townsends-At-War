@@ -26,12 +26,12 @@
 
   function renderSources() {
     sourceList.innerHTML = SOURCES.map(s => {
-      const names = s.people.map(id => PEOPLE.find(p => p.id === id)?.name).filter(Boolean);
+      const names = s.people.map(id => { const p = PEOPLE.find(person => person.id === id); return p?.reference_name || p?.name; }).filter(Boolean);
       const isPdf = /\.pdf($|\?)/i.test(s.file);
       return `<article class="source-row">
         <span class="source-ref">${esc(s.id)}</span>
         <div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.type)}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small></div>
-        <div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View source'} <span>↗</span></a>` : '<span class="source-open muted">Citation only</span>'}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">AWM catalogue ↗</a>` : ''}</div>
+        <div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View source'} <span>↗</span></a>` : '<span class="source-open muted">Citation only</span>'}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">Open external source ↗</a>` : ''}</div>
       </article>`;
     }).join('');
   }
@@ -49,12 +49,11 @@
       ? `<a href="${esc(item.award.url)}" target="_blank" rel="noopener">${esc(item.name)}<span>↗</span></a>`
       : `<span>${esc(item.name)}</span>`}</li>`).join('');
 
-    const ribbonItems = (p.ribbon_assets || []).map((asset, i) => {
-      const item = awardList[i];
-      if (!item) return '';
+    const ribbonItems = awardList.map(item => {
+      if (!item || !item.award?.ribbon_url) return '';
       const href = item.award?.url || '#';
       return `<a class="ribbon-link" href="${esc(href)}" ${href !== '#' ? 'target="_blank" rel="noopener"' : ''} title="${esc(item.name)}" aria-label="Open ${esc(item.name)} award information">
-        <img src="assets/ribbons/${esc(asset)}.png" alt="${esc(item.name)} ribbon" loading="lazy">
+        <img src="${esc(item.award.ribbon_url)}" alt="${esc(item.name)} ribbon" loading="lazy" referrerpolicy="no-referrer">
       </a>`;
     }).filter(Boolean);
 
@@ -82,7 +81,7 @@
           </section>
           ${(p.photos || []).length ? `<section class="profile-card"><div class="block-heading"><p class="eyebrow">PHOTOGRAPHIC RECORD</p><h3>Portraits under review</h3></div><div class="photo-gallery">${p.photos.map(photo => `<a href="${esc(photo.file)}" target="_blank" rel="noopener"><img src="${esc(photo.file)}" alt="${esc(photo.caption)}"><p>${esc(photo.caption)} · ${esc(photo.source)}</p></a>`).join('')}</div>${p.photo_note ? `<p class="photo-note">${esc(p.photo_note)}</p>` : ''}</section>` : ''}
           <section class="profile-card"><div class="block-heading"><p class="eyebrow">DOCUMENTARY RECORD</p><h3>Sources</h3></div>
-            ${linked.length ? linked.map(s => `${s.file ? `<a class="profile-source" href="${esc(s.file)}" target="_blank" rel="noopener"><span class="source-ref">${esc(s.id)}</span><span><b>${esc(s.title)}</b><small>${esc(s.type)}</small><small>${esc(s.citation || '')}</small></span><span class="out-arrow">↗</span></a>` : `<div class="profile-source"><span class="source-ref">${esc(s.id)}</span><span><b>${esc(s.title)}</b><small>${esc(s.type)}</small><small>${esc(s.citation || '')}</small></span></div>`}`).join('') : '<p class="muted">No source documents are currently linked.</p>'}
+            ${linked.length ? linked.map(s => { const href = s.file || s.external_url; return `<a class="profile-source" href="${esc(href || '#')}" ${href ? 'target="_blank" rel="noopener"' : ''}><span class="source-ref">${esc(s.id)}</span><span><b>${esc(s.title)}</b><small>${esc(s.type)}</small><small>${esc(s.citation || '')}</small></span>${href ? '<span class="out-arrow">↗</span>' : ''} </a>`; }).join('') : '<p class="muted">No source documents are currently linked.</p>'}
           </section>
         </div>
         ${awardList.length ? `<div class="profile-side">
