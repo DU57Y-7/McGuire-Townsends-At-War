@@ -1,6 +1,6 @@
 # McGuire–Townsends at War
 
-**Archive release: v1.5**
+**Archive release: v1.6**
 
 Static family military-history archive and research workspace, designed for GitHub Pages.
 
@@ -22,6 +22,7 @@ A source can be linked to multiple people. Keep one source record and list all r
 People use P001, P002, etc.; sources use S001, S002, etc. IDs are permanent and independent of book chapter order. Distinct people with the same name retain separate IDs and service numbers. In source-register references only, the two James Peter McGuires are labelled I (WWI, Service No. 639) and II (WWII, NX147243); their profile names remain unchanged.
 
 ## Identity and relationship decisions
+- Family relationships: Arthur William Townsend is the father of Ida Ellen Townsend; James Peter McGuire I is the uncle of James Peter McGuire II; Owen Patrick McGuire is the brother of James Peter McGuire II; Francis Kitchener Townsend is the uncle of Ida Ellen Townsend; and James Peter McGuire II is the husband of Ida Ellen Townsend.
 - P002 is James Peter McGuire I, WWI, Service No. 639.
 - Both J. McGuire portraits in *The Queenslander* issues of 3 June and 16 September 1916 are identified by the family as P002.
 - P003 is the separate WWII James Peter McGuire, NX147243.

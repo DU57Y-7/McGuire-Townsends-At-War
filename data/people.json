@@ -4,9 +4,9 @@
     "name": "Arthur William Townsend",
     "service_number": "194",
     "conflict": "WWI",
-    "relationship": "2 × Great Grandfather",
+    "relationship": "Father of Ida Ellen Townsend",
     "branch": "Townsend",
-    "summary": "Australian Imperial Force serviceman of the First World War. His National Archives of Australia service record is retained as the primary source for his enlistment and service history. Details will be expanded as the record is transcribed.",
+    "summary": "First World War Australian Imperial Force serviceman. His service record is the primary source for his enlistment and military history. He was the father of Ida Ellen Townsend.",
     "sources": [
       "S001"
     ],
@@ -35,9 +35,9 @@
     "name": "James Peter McGuire",
     "service_number": "639",
     "conflict": "WWI",
-    "relationship": "3 × Great Uncle",
+    "relationship": "Uncle of James Peter McGuire II",
     "branch": "McGuire",
-    "summary": "First World War Australian Imperial Force serviceman. His record identifies service with the 42nd and 49th Battalions. The Australian War Memorial Roll of Honour records that he was killed in action in Belgium on 7 June 1917. The two portraits captioned J. McGuire in The Queenslander (3 June and 16 September 1916) are identified by the family as him. He is a different person from James Peter McGuire (NX147243), who served in the Second World War.",
+    "summary": "First World War Australian Imperial Force serviceman, Service No. 639. His record identifies service with the 42nd and 49th Battalions. The Australian War Memorial Roll of Honour records that he was killed in action in Belgium on 7 June 1917. The two portraits captioned J. McGuire in The Queenslander (3 June and 16 September 1916) are identified by the family as him. He was the uncle of James Peter McGuire II.",
     "sources": [
       "S002",
       "S003",
@@ -73,9 +73,9 @@
     "name": "James Peter McGuire",
     "service_number": "NX147243",
     "conflict": "WWII",
-    "relationship": "—",
+    "relationship": "Husband of Ida Ellen Townsend",
     "branch": "McGuire",
-    "summary": "Second World War serviceman and great-grandfather. Born in 1917 at Byron Bay, New South Wales, and married Nelly (Nelly / Nel) Townsend. Died in January 2002. This profile is distinct from the First World War James Peter McGuire (Service No. 639).",
+    "summary": "Second World War serviceman, Service No. NX147243. Born on 16 July 1917 at Lismore, New South Wales, according to his Nominal Roll certificate. He was the husband of Ida Ellen Townsend, known to the family as Nelly or Nel.",
     "sources": [
       "S010"
     ],
@@ -110,9 +110,9 @@
     "name": "Francis Kitchener Townsend",
     "service_number": "NX47932",
     "conflict": "WWII",
-    "relationship": "3 × Great Uncle",
+    "relationship": "Uncle of Ida Ellen Townsend",
     "branch": "Townsend",
-    "summary": "Born 19 August 1916 at Mallangany, New South Wales, according to the National Archives of Australia record. His attestation form records enlistment at Newcastle, NSW, on 2 June 1940, occupation as a bullock driver, and single marital status. The record names Ivy Toohey as next of kin. Further service details are to be transcribed from the nine-page file.",
+    "summary": "Second World War serviceman, Service No. NX47932. Born 19 August 1916 at Mallangany, New South Wales. His National Archives of Australia record documents his service. He was the uncle of Ida Ellen Townsend.",
     "sources": [
       "S007",
       "S012"
@@ -152,9 +152,9 @@
     "name": "Owen Patrick McGuire",
     "service_number": "NX73310",
     "conflict": "WWII",
-    "relationship": "2 × Great Uncle",
+    "relationship": "Brother of James Peter McGuire II",
     "branch": "McGuire",
-    "summary": "Second World War serviceman. Born 12 June 1920 at Byron Bay, New South Wales. Died 14 May 1943. His supplied nominal-roll record identifies his posting at death as 2/12 Field Ambulance.",
+    "summary": "Second World War serviceman, Service No. NX73310. He was the brother of James Peter McGuire II.",
     "sources": [
       "S011"
     ],
@@ -189,9 +189,9 @@
     "formal_name": "Ida Ellen Townsend",
     "service_number": "—",
     "conflict": "FAMILY",
-    "relationship": "—",
+    "relationship": "Wife of James Peter McGuire II",
     "branch": "Townsend",
-    "summary": "Nelly, also known as Nel, is the family member recorded under the formal name Ida Ellen Townsend in some genealogical records. She married James Peter McGuire (NX147243). Family recollections identify Nelly / Nel as the name by which she was known; the website therefore uses Nelly as her display name.",
+    "summary": "Known to the family as Nelly or Nel. Her formal recorded name was Ida Ellen Townsend. She was the wife of James Peter McGuire II.",
     "sources": [],
     "ribbons": [],
     "ribbon_assets": []

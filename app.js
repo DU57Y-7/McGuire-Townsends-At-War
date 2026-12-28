@@ -6,6 +6,12 @@
   const search = document.getElementById('searchPeople');
   const filter = document.getElementById('conflictFilter');
   const count = document.getElementById('peopleCount');
+  const sourcePersonFilter = document.getElementById('sourcePersonFilter');
+  const sourceWarFilter = document.getElementById('sourceWarFilter');
+  const sourceTypeFilter = document.getElementById('sourceTypeFilter');
+  const sourceCount = document.getElementById('sourceCount');
+  const tabs = [...document.querySelectorAll('[data-view]')];
+  const panels = [...document.querySelectorAll('[data-panel]')];
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const sourceById = id => SOURCES.find(s => s.id === id);
 
@@ -25,13 +31,18 @@
   }
 
   function renderSources() {
-    sourceList.innerHTML = SOURCES.map(s => {
+    const personId = sourcePersonFilter.value;
+    const war = sourceWarFilter.value;
+    const docType = sourceTypeFilter.value;
+    const filtered = SOURCES.filter(s => (!personId || s.people.includes(personId)) && (!war || s.war === war) && (!docType || s.document_type === docType));
+    sourceCount.textContent = `${filtered.length} of ${SOURCES.length} sources`;
+    sourceList.innerHTML = filtered.map(s => {
       const names = s.people.map(id => { const p = PEOPLE.find(person => person.id === id); return p?.reference_name || p?.name; }).filter(Boolean);
       const isPdf = /\.pdf($|\?)/i.test(s.file);
       return `<article class="source-row">
         <span class="source-ref">${esc(s.id)}</span>
-        <div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.type)}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small></div>
-        <div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View source'} <span>↗</span></a>` : '<span class="source-open muted">Citation only</span>'}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">Open external source ↗</a>` : ''}</div>
+        <div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.document_type || s.type)} · ${esc(s.war || '')}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small></div>
+        <div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View source'} <span>↗</span></a>` : '<span class="source-open muted">Citation only</span>'}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">${esc(s.external_label || "Open external source")} ↗</a>` : ''}</div>
       </article>`;
     }).join('');
   }
@@ -67,7 +78,7 @@
     const rack = rows.map(row => `<div class="ribbon-row">${row.join('')}</div>`).join('');
     const details = [
       ['Service number', p.service_number], ['Conflict', p.conflict === 'WWI' ? 'First World War' : p.conflict === 'WWII' ? 'Second World War' : 'Family profile'],
-      ['Relation to James Peter & Ida Ellen McGuire', p.relationship], ['Family branch', p.branch], ['Archive ID', p.id]
+      ['Family relationship', p.relationship], ['Family branch', p.branch], ['Archive ID', p.id]
     ];
     if (p.formal_name) details.splice(1, 0, ['Formal name in some records', p.formal_name]);
     profileContent.innerHTML = `
@@ -81,7 +92,7 @@
           </section>
           ${(p.photos || []).length ? `<section class="profile-card"><div class="block-heading"><p class="eyebrow">PHOTOGRAPHIC RECORD</p><h3>Portraits under review</h3></div><div class="photo-gallery">${p.photos.map(photo => `<a href="${esc(photo.file)}" target="_blank" rel="noopener"><img src="${esc(photo.file)}" alt="${esc(photo.caption)}"><p>${esc(photo.caption)} · ${esc(photo.source)}</p></a>`).join('')}</div>${p.photo_note ? `<p class="photo-note">${esc(p.photo_note)}</p>` : ''}</section>` : ''}
           <section class="profile-card"><div class="block-heading"><p class="eyebrow">DOCUMENTARY RECORD</p><h3>Sources</h3></div>
-            ${linked.length ? linked.map(s => { const href = s.file || s.external_url; return `<a class="profile-source" href="${esc(href || '#')}" ${href ? 'target="_blank" rel="noopener"' : ''}><span class="source-ref">${esc(s.id)}</span><span><b>${esc(s.title)}</b><small>${esc(s.type)}</small><small>${esc(s.citation || '')}</small></span>${href ? '<span class="out-arrow">↗</span>' : ''} </a>`; }).join('') : '<p class="muted">No source documents are currently linked.</p>'}
+            ${linked.length ? linked.map(s => { const href = s.file || s.external_url; return `<a class="profile-source" href="${esc(href || '#')}" ${href ? 'target="_blank" rel="noopener"' : ''}><span class="source-ref">${esc(s.id)}</span><span><b>${esc(s.title)}</b><small>${esc(s.document_type || s.type)}</small><small>${esc(s.citation || '')}</small></span>${href ? '<span class="out-arrow">↗</span>' : ''} </a>`; }).join('') : '<p class="muted">No source documents are currently linked.</p>'}
           </section>
         </div>
         ${awardList.length ? `<div class="profile-side">
@@ -118,12 +129,24 @@
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && dialog.classList.contains('is-open')) closeProfile();
   });
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    const view = tab.dataset.view;
+    tabs.forEach(item => { const active = item === tab; item.classList.toggle('is-active', active); item.setAttribute('aria-pressed', String(active)); });
+    panels.forEach(panel => { panel.hidden = panel.dataset.panel !== view; });
+    history.replaceState(null, '', view === 'sources' ? '#sources' : '#people');
+    window.scrollTo({top:0,behavior:'smooth'});
+  }));
   search.addEventListener('input', renderPeople);
+  sourcePersonFilter.addEventListener('change', renderSources);
+  sourceWarFilter.addEventListener('change', renderSources);
+  sourceTypeFilter.addEventListener('change', renderSources);
   filter.addEventListener('change', renderPeople);
   window.addEventListener('hashchange', () => {
     if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));
   });
 
+  sourcePersonFilter.innerHTML += PEOPLE.map(p => `<option value="${esc(p.id)}">${esc(p.name)} · ${esc(p.service_number)}</option>`).join('');
+  sourceTypeFilter.innerHTML += [...new Set(SOURCES.map(s => s.document_type).filter(Boolean))].sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
   renderPeople();
   renderSources();
   if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));

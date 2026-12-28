@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.6 — 29 December 2026
+- Moved the source register into its own tab, hidden until Sources is selected.
+- Added filters for person, war and document type.
+- Replaced generational relationship labels with the specified direct family relationships.
+- Expanded the JPM I source register to include the NAA service dossier, AWM embarkation roll, AWM Roll of Honour, both Queenslander issues and both portrait references; linked the WWII nominal-roll certificate to JPM II.
+- Added a 1px separation between ribbon bars and retained the official British-issued Victory Medal ribbon awarded to Australians.
+
+
 ## v1.5 — 29 December 2026
 - Restored ribbon displays using existing ribbon-bar SVG files hosted by Wikimedia Commons; each ribbon remains clickable through to the Australian Department of Defence award page.
 - Added source-register-only labels James Peter McGuire I (WWI, 639) and James Peter McGuire II (WWII, NX147243); profile display names remain unchanged.

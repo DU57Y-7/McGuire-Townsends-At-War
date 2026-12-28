@@ -16,7 +16,7 @@
   <a class="brand" href="#top" aria-label="McGuire–Townsends at War home">
     <img class="brand-mark" src="assets/brand/poppy-insignia.png" alt=""><span class="brand-name">McGuire–Townsends <small>AT WAR</small></span>
   </a>
-  <nav aria-label="Main navigation"><a href="#people">People</a><a href="#sources">Sources</a></nav>
+  <nav class="view-tabs" aria-label="Archive sections"><button type="button" class="view-tab is-active" data-view="people" aria-pressed="true">People</button><button type="button" class="view-tab" data-view="sources" aria-pressed="false">Sources</button></nav>
 </header>
 <main id="top">
   <section class="hero">
@@ -29,7 +29,7 @@
     <div class="hero-mark" aria-hidden="true"><img src="assets/brand/poppy-insignia.png" alt=""></div>
   </section>
 
-  <section class="section people-section" id="people">
+  <section class="section people-section is-active" id="people" data-panel="people">
     <div class="section-heading">
       <div><p class="eyebrow">THE SERVICE RECORD</p><h2>People</h2></div>
       <p>Browse the family members and open a profile for their history, awards and source documents.</p>
@@ -42,12 +42,12 @@
     <div id="peopleGrid" class="people-grid" aria-live="polite"></div>
   </section>
 
-  <section class="source-section" id="sources">
+  <section class="source-section" id="sources" data-panel="sources" hidden>
     <div class="section-heading">
       <div><p class="eyebrow">THE DOCUMENTARY RECORD</p><h2>Sources</h2></div>
       <p>Every source has a permanent reference. A document can be connected to more than one person.</p>
     </div>
-    <div id="sourcesList" class="sources-list"></div>
+    <div class="source-filters" aria-label="Filter sources"><label>Person<select id="sourcePersonFilter"><option value="">All people</option></select></label><label>War<select id="sourceWarFilter"><option value="">All wars</option><option value="WWI">First World War</option><option value="WWII">Second World War</option><option value="FAMILY">Family</option></select></label><label>Document type<select id="sourceTypeFilter"><option value="">All document types</option></select></label><span id="sourceCount" class="result-count"></span></div><div id="sourcesList" class="sources-list" aria-live="polite"></div>
   </section>
 </main>
 <footer><a href="#top">McGuire–Townsends at War</a><span>Family military archive</span></footer>
