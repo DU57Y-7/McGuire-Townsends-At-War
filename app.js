@@ -12,6 +12,7 @@
   const sourceTypeFilter = document.getElementById('sourceTypeFilter');
   const sourceClassFilter = document.getElementById('sourceClassFilter');
   const sourceCount = document.getElementById('sourceCount');
+  const clearSourceFilters = document.getElementById('clearSourceFilters');
   const tabs = [...document.querySelectorAll('[data-view]')];
   const panels = [...document.querySelectorAll('[data-panel]')];
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -151,6 +152,13 @@
   sourceWarFilter.addEventListener('change', renderSources);
   sourceTypeFilter.addEventListener('change', renderSources);
   sourceClassFilter.addEventListener('change', renderSources);
+  clearSourceFilters.addEventListener('click', () => {
+    sourcePersonFilter.value = '';
+    sourceWarFilter.value = '';
+    sourceTypeFilter.value = '';
+    sourceClassFilter.value = '';
+    renderSources();
+  });
   filter.addEventListener('change', renderPeople);
   window.addEventListener('hashchange', () => {
     if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));

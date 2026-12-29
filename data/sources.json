@@ -316,5 +316,65 @@
     "document_type": "Commemorative certificate",
     "war": "WWII",
     "source_class": "Primary"
+  },
+  {
+    "id": "S023",
+    "title": "Arthur William Townsend — First World War Nominal Roll",
+    "file": "",
+    "people": [
+      "P001"
+    ],
+    "type": "Australian War Memorial · Collection R2422236 · Lieutenant · 33rd Australian Infantry Battalion",
+    "citation": "Australian War Memorial, First World War Nominal Roll entry for Arthur William Townsend. Records rank as Lieutenant, unit as 33rd Australian Infantry Battalion, conflict as First World War and fate as returned to Australia.",
+    "external_url": "https://www.awm.gov.au/collection/R2422236",
+    "external_label": "Open Australian War Memorial record",
+    "document_type": "Nominal roll",
+    "war": "WWI",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S024",
+    "title": "Arthur William Townsend — NSW War Memorials Register veteran record",
+    "file": "",
+    "people": [
+      "P001"
+    ],
+    "type": "NSW War Memorials Register · Lieutenant Arthur William Townsend",
+    "citation": "NSW Government, War Memorials Register, veteran profile for Lieutenant Arthur William Townsend. A state memorial-register entry; use alongside the contemporary service record for biographical and service details.",
+    "external_url": "https://www.warmemorialsregister.nsw.gov.au/veterans/lieutenant-arthur-william-townsend",
+    "external_label": "Open NSW War Memorials Register record",
+    "document_type": "Veteran register",
+    "war": "WWI",
+    "source_class": "Secondary"
+  },
+  {
+    "id": "S025",
+    "title": "Arthur William Townsend — 36th Battalion profile",
+    "file": "",
+    "people": [
+      "P001"
+    ],
+    "type": "The Harrower Collection · 36th Battalion · page 33",
+    "citation": "The Harrower Collection, 36th Battalion profile for Lieutenant 194 Arthur William Townsend. Secondary research compilation containing biographical details and a narrative of his service with the 36th Battalion and later 33rd Battalion. Check specific dates and events against his service record and unit records.",
+    "external_url": "https://harrowercollection.com.au/category/36th-battalion/page/33/",
+    "external_label": "Open The Harrower Collection profile",
+    "document_type": "Historical profile",
+    "war": "WWI",
+    "source_class": "Secondary"
+  },
+  {
+    "id": "S026",
+    "title": "Arthur William Townsend — AIF Project personnel entry",
+    "file": "",
+    "people": [
+      "P001"
+    ],
+    "type": "Australian Defence Force Academy · AIF Project · Person ID 303323",
+    "citation": "Australian Defence Force Academy, AIF Project personnel database, person entry PID 303323 for Arthur William Townsend. A searchable research database derived from historical AIF personnel records; treat as a finding aid and verify details against original service documents.",
+    "external_url": "https://aif.adfa.edu.au/showPerson?pid=303323",
+    "external_label": "Open AIF Project personnel entry",
+    "document_type": "Personnel database entry",
+    "war": "WWI",
+    "source_class": "Secondary"
   }
 ]
