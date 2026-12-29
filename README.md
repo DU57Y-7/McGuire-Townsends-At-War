@@ -37,3 +37,12 @@ The workflow in `.github/workflows/pages.yml` publishes the repository root on p
 
 ## Research integrity
 Keep original scans distinct from crops. Record publication and page details for extracted images. Keep private or restricted personal records out of the public website unless publication is appropriate and authorised.
+
+
+## Newspaper source grouping
+
+The two *Queenslander* pages are the primary source records (S005 and S006). Each enhanced J. McGuire portrait crop is displayed as a related image under its matching full page, not as an independent source-register entry. The portrait records S008 and S009 remain hidden from the register for traceability. Both page scans and both portrait crops originate from State Library of Queensland OneSearch.
+
+## Local document assets
+
+The source register uses local paths under `assets/documents/` and `assets/newspapers/`. The repository must contain the files from the `mtw-assets-v1.10.zip` asset package at those exact paths for the links to resolve. The only intentionally external source links are the Australian War Memorial records.
