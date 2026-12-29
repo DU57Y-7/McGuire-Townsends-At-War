@@ -46,4 +46,8 @@ The two *Queenslander* pages are the primary source records (S005 and S006). Eac
 ## Local document assets
 
 The source register uses local paths under `assets/documents/` and `assets/newspapers/`. The repository must contain the files from the `mtw-assets-v1.10.zip` asset package at those exact paths for the links to resolve. The only intentionally external source links are the Australian War Memorial records.
-\n## Evidence and awards\n- The source register records primary/secondary classification for each source. Classify contemporaneous records and original documents as primary; later interpretation and research summaries as secondary.\n- Medal and award assignments are researched family conclusions based on family knowledge, service records and award correspondence. Preserve the current assignments; do not remove or downgrade them merely because each individual medal is not represented by a separate source-register entry. Add supporting source links as further records are catalogued.\n- Nell McGuire's civil and family sources are being gathered and will be added as they become available. An empty source list is a temporary research state, not a data error.\n
+
+## Evidence and awards
+- The source register records primary/secondary classification for each source. Classify contemporaneous records and original documents as primary; later interpretation and research summaries as secondary.
+- Medal and award assignments are researched family conclusions based on family knowledge, service records and award correspondence. Preserve the current assignments; do not remove or downgrade them merely because each individual medal is not represented by a separate source-register entry. Add supporting source links as further records are catalogued.
+- Nell McGuire's civil and family sources are being gathered and will be added as they become available. An empty source list is a temporary research state, not a data error.

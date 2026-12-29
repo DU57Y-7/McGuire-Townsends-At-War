@@ -30,9 +30,9 @@ for person in people:
 
 # Keep the generated runtime dataset as the single output consumed by the site.
 (root / 'data.js').write_text(
-    'const PEOPLE = ' + json.dumps(people, ensure_ascii=False) + ';\\n' +
-    'const SOURCES = ' + json.dumps(sources, ensure_ascii=False) + ';\\n' +
-    'const AWARDS = ' + json.dumps(awards, ensure_ascii=False) + ';\\n',
+    'const PEOPLE = ' + json.dumps(people, ensure_ascii=False) + ';\n' +
+    'const SOURCES = ' + json.dumps(sources, ensure_ascii=False) + ';\n' +
+    'const AWARDS = ' + json.dumps(awards, ensure_ascii=False) + ';\n',
     encoding='utf-8'
 )
 print(f'Generated data.js: {len(people)} people, {len(sources)} sources')
