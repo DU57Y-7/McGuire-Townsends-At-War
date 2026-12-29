@@ -69,17 +69,17 @@
     "reference_name": "James Peter McGuire I",
     "photos": [
       {
-        "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL2014195",
-        "caption": "J. McGuire portrait crop — 3 June 1916",
-        "source": "State Library of Queensland OneSearch · FL2014195"
+        "file": "assets/newspapers/portraits/james-peter-mcguire-1916-06-03.jpg",
+        "caption": "Enhanced portrait crop from 3 June 1916 page",
+        "source": "Grouped under S005 · State Library of Queensland OneSearch"
       },
       {
-        "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL2044822",
-        "caption": "J. McGuire portrait crop — 16 September 1916",
-        "source": "State Library of Queensland OneSearch · FL2044822"
+        "file": "assets/newspapers/portraits/james-peter-mcguire-1916-09-16.jpg",
+        "caption": "Enhanced portrait crop from 16 September 1916 page",
+        "source": "Grouped under S006 · State Library of Queensland OneSearch"
       }
     ],
-    "photo_note": "Both portraits are identified by the family as James Peter McGuire I (Service No. 639). The original full newspaper pages are linked in the Sources register."
+    "photo_note": "Both enhanced portraits are crops from the two full newspaper pages listed as S005 and S006. The family identifies both as James Peter McGuire I (Service No. 639)."
   },
   {
     "id": "P003",
