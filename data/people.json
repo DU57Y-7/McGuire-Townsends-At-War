@@ -66,7 +66,20 @@
       "wwi-james-bwm",
       "wwi-james-victory"
     ],
-    "reference_name": "James Peter McGuire I"
+    "reference_name": "James Peter McGuire I",
+    "photos": [
+      {
+        "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL2014195",
+        "caption": "J. McGuire portrait crop — 3 June 1916",
+        "source": "State Library of Queensland OneSearch · FL2014195"
+      },
+      {
+        "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL2044822",
+        "caption": "J. McGuire portrait crop — 16 September 1916",
+        "source": "State Library of Queensland OneSearch · FL2044822"
+      }
+    ],
+    "photo_note": "Both portraits are identified by the family as James Peter McGuire I (Service No. 639). The original full newspaper pages are linked in the Sources register."
   },
   {
     "id": "P003",

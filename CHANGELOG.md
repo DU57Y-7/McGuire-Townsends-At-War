@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.8 — 29 December 2026
+- Fixed Ida Ellen (Nel) Townsend's display name in both the runtime data and JSON catalogue; the profile and people card now use the same canonical data.
+- Restored the four supplied SLQ OneSearch image assets as direct State Library digital item links: two complete newspaper pages and two matching portrait crops. Linked S005/S006 to the original full-page scans and S008/S009 to the supplied portrait crops; added OneSearch catalogue search links and collection attribution.
+- Added a full mobile layout pass for the header, people grid, source filters and rows, profile dialog, photo gallery and ribbon rack. Removed ribbon borders and retained uniform bars with clear spacing.
+
+
 ## v1.7 — 29 December 2026
 - Repaired the Sources tab using delegated click handling, explicit panel visibility and deep-link-aware tab state; added cache-busting for app and stylesheet.
 - Changed the family profile display name to Ida Ellen (Nel) Townsend.
