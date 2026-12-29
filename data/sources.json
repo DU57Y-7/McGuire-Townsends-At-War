@@ -202,12 +202,12 @@
   {
     "id": "S015",
     "title": "James Peter McGuire I — Commonwealth War Graves Commission commemorative certificate",
-    "file": "",
+    "file": "assets/documents/Private James Peter Mcguire - CWGC Certificate.pdf",
     "people": [
       "P002"
     ],
     "type": "Commonwealth War Graves Commission · Service No. 639 · Ypres (Menin Gate) Memorial, Panel 29",
-    "citation": "Commonwealth War Graves Commission commemorative certificate supplied by the family. Records Private James Peter McGuire, Service No. 639, 49th Battalion, Australian Infantry, AIF; died 7 June 1917; commemorated at Ypres (Menin Gate) Memorial, Panel 29. The original PDF has been received and is awaiting transfer to the website repository.",
+    "citation": "Commonwealth War Graves Commission commemorative certificate supplied by the family. Records Private James Peter McGuire, Service No. 639, 49th Battalion, Australian Infantry, AIF; died 7 June 1917; commemorated at Ypres (Menin Gate) Memorial, Panel 29.",
     "external_url": "",
     "document_type": "Commemorative certificate",
     "war": "WWI",
@@ -300,6 +300,20 @@
     "external_url": "https://www.newspapers.com/article/the-northern-star-memorial/196398819/",
     "external_label": "Open Newspapers.com clipping",
     "document_type": "Newspaper clipping",
+    "war": "WWII",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S022",
+    "title": "Owen Patrick McGuire — Commonwealth War Graves Commission commemorative certificate",
+    "file": "assets/documents/Private Owen Patrick Mcguire - CWGC Certificate.pdf",
+    "people": [
+      "P005"
+    ],
+    "type": "Commonwealth War Graves Commission · Service No. NX73310 · Sydney Memorial, Panel 3",
+    "citation": "Commonwealth War Graves Commission commemorative certificate supplied by the family. Records Private Owen Patrick McGuire, Service No. NX73310, A.I.F. 2/12 Field Ambulance, Australian Army Medical Corps; died 14 May 1943 aged 22; commemorated at Sydney Memorial, Panel 3. The certificate also names his parents as John Michael and Elsie May McGuire, of Tatham, New South Wales.",
+    "external_url": "",
+    "document_type": "Commemorative certificate",
     "war": "WWII",
     "source_class": "Primary"
   }
