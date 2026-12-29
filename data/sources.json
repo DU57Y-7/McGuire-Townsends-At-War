@@ -69,7 +69,7 @@
       {
         "source_id": "S008",
         "label": "Enhanced portrait crop — J. McGuire",
-        "file": "assets/documents/james-peter-mcguire-1916-06-03-portrait.jpg",
+        "file": "assets/documents/james-peter-mcguire-1916-06-03.jpg",
         "person": "James Peter McGuire I (Service No. 639)"
       }
     ]
@@ -90,7 +90,7 @@
       {
         "source_id": "S009",
         "label": "Enhanced portrait crop — J. McGuire",
-        "file": "assets/documents/james-peter-mcguire-1916-09-16-portrait.jpg",
+        "file": "assets/documents/james-peter-mcguire-1916-09-16.jpg",
         "person": "James Peter McGuire I (Service No. 639)"
       }
     ]
@@ -111,7 +111,7 @@
   {
     "id": "S008",
     "title": "James Peter McGuire I — portrait, 3 June 1916",
-    "file": "assets/documents/james-peter-mcguire-1916-06-03-portrait.jpg",
+    "file": "assets/documents/james-peter-mcguire-1916-06-03.jpg",
     "people": [
       "P002"
     ],
@@ -125,7 +125,7 @@
   {
     "id": "S009",
     "title": "James Peter McGuire I — portrait, 16 September 1916",
-    "file": "assets/documents/james-peter-mcguire-1916-09-16-portrait.jpg",
+    "file": "assets/documents/james-peter-mcguire-1916-09-16.jpg",
     "people": [
       "P002"
     ],
