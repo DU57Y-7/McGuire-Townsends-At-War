@@ -21,10 +21,9 @@
     ],
     "type": "National Archives of Australia · B2455 · Service No. 639",
     "citation": "National Archives of Australia, series B2455, service record of James Peter McGuire, service no. 639.",
-    "external_url": "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/BasicSearch.aspx",
+    "external_url": "",
     "document_type": "Service record",
-    "war": "WWI",
-    "external_label": "Search NAA RecordSearch"
+    "war": "WWI"
   },
   {
     "id": "S003",
@@ -38,7 +37,7 @@
     "external_url": "https://www.awm.gov.au/collection/R2018275",
     "document_type": "Embarkation roll",
     "war": "WWI",
-    "external_label": "Open AWM record"
+    "external_label": "Open Australian War Memorial record"
   },
   {
     "id": "S004",
@@ -52,40 +51,38 @@
     "external_url": "https://www.awm.gov.au/collection/R1651642",
     "document_type": "Roll of Honour",
     "war": "WWI",
-    "external_label": "Open AWM record"
+    "external_label": "Open Australian War Memorial record"
   },
   {
     "id": "S005",
     "title": "The Queenslander — 84th Expeditionary Force Number, page 23",
-    "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL1775010",
+    "file": "",
     "people": [
       "P002"
     ],
     "type": "The Queenslander · 3 June 1916 · 84th Expeditionary Force Number · p. 23",
     "citation": "State Library of Queensland, OneSearch, digital item FL1775010. The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23. Portrait captioned J. McGuire; identified by the family as James Peter McGuire I, Service No. 639.",
-    "external_url": "https://onesearch.slq.qld.gov.au/discovery/search?query=any,contains,FL1775010&vid=61SLQ_INST:SLQ",
+    "external_url": "",
     "document_type": "Newspaper page",
-    "war": "WWI",
-    "external_label": "Open in SLQ OneSearch"
+    "war": "WWI"
   },
   {
     "id": "S006",
     "title": "The Queenslander — 98th Expeditionary Force Number, page 22",
-    "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL1776316",
+    "file": "",
     "people": [
       "P002"
     ],
     "type": "The Queenslander · 16 September 1916 · 98th Expeditionary Force Number · p. 22",
     "citation": "State Library of Queensland, OneSearch, digital item FL1776316. The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22. Portrait captioned J. McGuire; identified by the family as James Peter McGuire I, Service No. 639.",
-    "external_url": "https://onesearch.slq.qld.gov.au/discovery/search?query=any,contains,FL1776316&vid=61SLQ_INST:SLQ",
+    "external_url": "",
     "document_type": "Newspaper page",
-    "war": "WWI",
-    "external_label": "Open in SLQ OneSearch"
+    "war": "WWI"
   },
   {
     "id": "S007",
     "title": "Francis Kitchener Townsend — Second World War service record",
-    "file": "assets/documents/francis-kitchener-townsend-wwii.pdf",
+    "file": "",
     "people": [
       "P004"
     ],
@@ -98,30 +95,28 @@
   {
     "id": "S008",
     "title": "James Peter McGuire I — portrait, 3 June 1916",
-    "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL2014195",
+    "file": "",
     "people": [
       "P002"
     ],
     "type": "Portrait reproduced from The Queenslander; identified by the family as James Peter McGuire I",
     "citation": "State Library of Queensland, OneSearch, digital item FL2014195. Portrait crop from The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23. Captioned J. McGuire; identified by the family as James Peter McGuire I, Service No. 639.",
-    "external_url": "https://onesearch.slq.qld.gov.au/discovery/search?query=any,contains,FL2014195&vid=61SLQ_INST:SLQ",
+    "external_url": "",
     "document_type": "Portrait",
-    "war": "WWI",
-    "external_label": "Open in SLQ OneSearch"
+    "war": "WWI"
   },
   {
     "id": "S009",
     "title": "James Peter McGuire I — portrait, 16 September 1916",
-    "file": "https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL2044822",
+    "file": "",
     "people": [
       "P002"
     ],
     "type": "Portrait reproduced from The Queenslander; identified by the family as James Peter McGuire I",
     "citation": "State Library of Queensland, OneSearch, digital item FL2044822. Portrait crop from The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22. Captioned J. McGuire; identified by the family as James Peter McGuire I, Service No. 639.",
-    "external_url": "https://onesearch.slq.qld.gov.au/discovery/search?query=any,contains,FL2044822&vid=61SLQ_INST:SLQ",
+    "external_url": "",
     "document_type": "Portrait",
-    "war": "WWI",
-    "external_label": "Open in SLQ OneSearch"
+    "war": "WWI"
   },
   {
     "id": "S010",
@@ -152,7 +147,7 @@
   {
     "id": "S012",
     "title": "Francis Kitchener Townsend — Second World War nominal-roll certificate",
-    "file": "",
+    "file": "assets/documents/francis-kitchener-townsend-wwii.pdf",
     "people": [
       "P004"
     ],

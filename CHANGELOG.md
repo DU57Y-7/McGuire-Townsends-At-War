@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.9 — 29 December 2026
+- Added I / II identifiers to the two James Peter McGuire cards and source-person filter labels only; profile headings continue to show James Peter McGuire.
+- Removed all external source links except the two Australian War Memorial records (embarkation roll and Roll of Honour).
+- Restored direct local PDF paths for the Arthur William Townsend WWI record and the three WWII Nominal Roll certificates. Corrected the Francis source to point to his local Nominal Roll certificate rather than mislabelling it as the NAA service dossier.
+- Sources with missing local copies are now citation-only rather than sending visitors to external search pages. The missing JPM I NAA PDF, FKT NAA dossier and two SLQ newspaper pages / portrait crops still need to be added to the repository assets before they can open locally.
+
+
 ## v1.8 — 29 December 2026
 - Fixed Ida Ellen (Nel) Townsend's display name in both the runtime data and JSON catalogue; the profile and people card now use the same canonical data.
 - Restored the four supplied SLQ OneSearch image assets as direct State Library digital item links: two complete newspaper pages and two matching portrait crops. Linked S005/S006 to the original full-page scans and S008/S009 to the supplied portrait crops; added OneSearch catalogue search links and collection attribution.

@@ -1,6 +1,6 @@
 # McGuire–Townsends at War
 
-**Archive release: v1.6**
+**Archive release: v1.9**
 
 Static family military-history archive and research workspace, designed for GitHub Pages.
 
@@ -9,17 +9,17 @@ Static family military-history archive and research workspace, designed for GitH
 - `data/people.json` — person profiles, relationships, source links and award/ribbon assignments.
 - `data/sources.json` — permanent source register.
 - `data/awards.json` — award names and official Australian Department of Defence links.
-- `assets/documents/` — service records and documentary copies.
+- `assets/documents/` — locally hosted service records and documentary copies.
 - `assets/newspaper/` — newspaper page scans.
 - `assets/portraits/` — portrait scans and extracts.
-- Ribbon-bar SVGs are sourced from Wikimedia Commons and linked directly from the award catalogue; source and licence details are available on each Commons file page.
+- Ribbon-bar SVGs are stored locally in the site assets.
 - `assets/brand/` — poppy-and-gold insignia.
 - `CHANGELOG.md` — release notes.
 
 A source can be linked to multiple people. Keep one source record and list all relevant person IDs in its `people` array.
 
 ## Permanent identifiers
-People use P001, P002, etc.; sources use S001, S002, etc. IDs are permanent and independent of book chapter order. Distinct people with the same name retain separate IDs and service numbers. In source-register references only, the two James Peter McGuires are labelled I (WWI, Service No. 639) and II (WWII, NX147243); their profile names remain unchanged.
+People use P001, P002, etc.; sources use S001, S002, etc. IDs are permanent and independent of book chapter order. Distinct people with the same name retain separate IDs and service numbers. On the People cards only, the two James Peter McGuires are labelled I (WWI, Service No. 639) and II (WWII, NX147243); their profile headings retain the name James Peter McGuire.
 
 ## Identity and relationship decisions
 - Family relationships: Arthur William Townsend is the father of Ida Ellen Townsend; James Peter McGuire I is the uncle of James Peter McGuire II; Owen Patrick McGuire is the brother of James Peter McGuire II; Francis Kitchener Townsend is the uncle of Ida Ellen Townsend; and James Peter McGuire II is the husband of Ida Ellen Townsend.

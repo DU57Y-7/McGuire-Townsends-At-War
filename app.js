@@ -24,7 +24,7 @@
     grid.innerHTML = found.map(p => `
       <a class="person-card" href="#person-${encodeURIComponent(p.id)}" data-person="${esc(p.id)}">
         <div class="card-top"><span class="person-id">${esc(p.id)}</span><span class="service-era">${p.conflict === 'WWI' ? '1914—1918' : p.conflict === 'WWII' ? '1939—1945' : 'FAMILY'}</span></div>
-        <h3>${esc(p.name)}</h3>
+        <h3>${esc(p.reference_name || p.name)}</h3>
         <p class="card-number">${esc(p.service_number)}</p>
         <div class="card-bottom"><span>${esc(p.relationship)}</span><span class="card-arrow">↗</span></div>
       </a>`).join('') || '<div class="empty-state">No matching people found.</div>';
@@ -155,7 +155,7 @@
     if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));
   });
 
-  sourcePersonFilter.innerHTML += PEOPLE.map(p => `<option value="${esc(p.id)}">${esc(p.name)} · ${esc(p.service_number)}</option>`).join('');
+  sourcePersonFilter.innerHTML += PEOPLE.map(p => `<option value="${esc(p.id)}">${esc(p.reference_name || p.name)} · ${esc(p.service_number)}</option>`).join('');
   sourceTypeFilter.innerHTML += [...new Set(SOURCES.map(s => s.document_type).filter(Boolean))].sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
   renderPeople();
   renderSources();
