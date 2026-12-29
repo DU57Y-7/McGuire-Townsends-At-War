@@ -198,5 +198,109 @@
     "document_type": "Service record",
     "war": "WWII",
     "source_class": "Primary"
+  },
+  {
+    "id": "S015",
+    "title": "James Peter McGuire I — Commonwealth War Graves Commission commemorative certificate",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "Commonwealth War Graves Commission · Service No. 639 · Ypres (Menin Gate) Memorial, Panel 29",
+    "citation": "Commonwealth War Graves Commission commemorative certificate supplied by the family. Records Private James Peter McGuire, Service No. 639, 49th Battalion, Australian Infantry, AIF; died 7 June 1917; commemorated at Ypres (Menin Gate) Memorial, Panel 29. The PDF has been received but is not yet hosted in the website repository.",
+    "external_url": "",
+    "document_type": "Commemorative certificate",
+    "war": "WWI",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S016",
+    "title": "James Peter McGuire I — Australian War Memorial person record",
+    "file": "",
+    "people": [
+      "P002"
+    ],
+    "type": "Australian War Memorial · Collection P10254953",
+    "citation": "Australian War Memorial, person record for Private James Peter McGuire, Service No. 639. Records his death on 7 June 1917 in Belgium and service with the 49th Australian Infantry Battalion.",
+    "external_url": "https://www.awm.gov.au/collection/P10254953",
+    "external_label": "Open Australian War Memorial record",
+    "document_type": "Person record",
+    "war": "WWI",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S017",
+    "title": "Owen Patrick McGuire — Australian War Memorial person record",
+    "file": "",
+    "people": [
+      "P005"
+    ],
+    "type": "Australian War Memorial · Collection P10288134",
+    "citation": "Australian War Memorial, person record for Private Owen Patrick McGuire, Service No. NX73310. Records his death on 14 May 1943 at sea off Brisbane and service with the Australian Army Service Corps.",
+    "external_url": "https://www.awm.gov.au/collection/P10288134",
+    "external_label": "Open Australian War Memorial record",
+    "document_type": "Person record",
+    "war": "WWII",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S018",
+    "title": "Owen Patrick McGuire — Australian War Memorial Roll of Honour",
+    "file": "",
+    "people": [
+      "P005"
+    ],
+    "type": "Australian War Memorial · Collection R1684832",
+    "citation": "Australian War Memorial, Roll of Honour record for Owen Patrick McGuire, Service No. NX73310. The record identifies his attachment to 2/12 Field Ambulance, death at sea off Brisbane on 14 May 1943, cause of death as killed in action, and commemoration at Sydney Memorial, Rookwood; Roll of Honour panel 83. Underlying source: AWM147 Roll of Honour cards, 1939–1945 War.",
+    "external_url": "https://www.awm.gov.au/collection/R1684832",
+    "external_label": "Open Australian War Memorial record",
+    "document_type": "Roll of Honour",
+    "war": "WWII",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S019",
+    "title": "Centaur wreck photos overwhelm — The Daily Telegraph",
+    "file": "",
+    "people": [
+      "P005"
+    ],
+    "type": "The Daily Telegraph · Lismore / Northern NSW",
+    "citation": "The Daily Telegraph, “Centaur wreck photos overwhelm”. Article URL supplied by the family. The article could not be independently opened during cataloguing; retain the supplied link and review the full article text when available.",
+    "external_url": "https://www.dailytelegraph.com.au/news/nsw/lismore/centaur-wreck-photos-overwhelm/news-story/893f671c25cfcdb9985b009413d26236",
+    "external_label": "Open The Daily Telegraph article",
+    "document_type": "Newspaper article",
+    "war": "WWII",
+    "source_class": "Secondary"
+  },
+  {
+    "id": "S020",
+    "title": "Private Kevin Francis Hogan and Private Owen Patrick McGuire — The Echo",
+    "file": "",
+    "people": [
+      "P005"
+    ],
+    "type": "The Echo · Byron Bay Historical Society · 22 April 2025",
+    "citation": "Byron Bay Historical Society, “Private Kevin Francis Hogan and Private Owen Patrick McGuire”, The Echo, 22 April 2025. A modern historical article discussing Owen's Northern Rivers background, enlistment, AASC service and loss aboard Centaur. It also reports family and local-history details; treat these as secondary interpretation and trace individual claims to contemporary or official records where possible.",
+    "external_url": "https://www.echo.net.au/2025/04/private-kevin-francis-hogan-and-private-owen-patrick-mcguire/",
+    "external_label": "Open The Echo article",
+    "document_type": "Historical article",
+    "war": "WWII",
+    "source_class": "Secondary"
+  },
+  {
+    "id": "S021",
+    "title": "The Northern Star — “Memorial” clipping",
+    "file": "",
+    "people": [
+      "P005"
+    ],
+    "type": "The Northern Star · digitised newspaper clipping · Newspapers.com",
+    "citation": "The Northern Star, newspaper clipping headed “Memorial”, supplied link to Newspapers.com clipping ID 196398819. The clipping page was blocked from direct inspection during cataloguing; confirm the printed date and transcribe its full wording from the clipping before relying on details not independently corroborated.",
+    "external_url": "https://www.newspapers.com/article/the-northern-star-memorial/196398819/",
+    "external_label": "Open Newspapers.com clipping",
+    "document_type": "Newspaper clipping",
+    "war": "WWII",
+    "source_class": "Primary"
   }
 ]
