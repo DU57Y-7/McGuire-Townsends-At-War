@@ -38,7 +38,7 @@
     sourceList.innerHTML = filtered.map(s => {
       const names = s.people.map(id => { const p = PEOPLE.find(person => person.id === id); return p?.reference_name || p?.name; }).filter(Boolean);
       const isPdf = /\.pdf($|\?)/i.test(s.file);
-      return `<article class="source-row"><span class="source-ref">${esc(s.id)}</span><div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.document_type || s.type)} · ${esc(s.war || '')}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small></div><div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View full page'} <span>↗</span></a>` : !s.external_url ? '<span class="source-open muted">Citation only</span>' : ''}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">${esc(s.external_label || "Open external source")} ↗</a>` : ''}</div></article>`;
+      return `<article class="source-row"><span class="source-ref">${esc(s.id)}</span><div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.document_type || s.type)} · ${esc(s.war || '')}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small></div><div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${'View Source'} <span>↗</span></a>` : !s.external_url ? '<span class="source-open muted">Citation only</span>' : ''}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">${ "View External Source" } ↗</a>` : ''}</div></article>`;
     }).join('');
   }
 
