@@ -61,18 +61,10 @@
       "P002"
     ],
     "type": "The Queenslander · 3 June 1916 · 84th Expeditionary Force Number · p. 23",
-    "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23. Origin: State Library of Queensland OneSearch, digital item FL1775010. The portrait crop is an enhanced copy of the J. McGuire portrait on this same page (digital item FL2014195), identified by the family as James Peter McGuire I, Service No. 639.",
+    "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23. Origin: State Library of Queensland OneSearch, digital item FL1775010.",
     "external_url": "",
     "document_type": "Newspaper issue",
-    "war": "WWI",
-    "related_images": [
-      {
-        "source_id": "S008",
-        "label": "Enhanced portrait crop — J. McGuire",
-        "file": "assets/documents/james-peter-mcguire-1916-06-03.jpg",
-        "person": "James Peter McGuire I (Service No. 639)"
-      }
-    ]
+    "war": "WWI"
   },
   {
     "id": "S006",
@@ -82,18 +74,10 @@
       "P002"
     ],
     "type": "The Queenslander · 16 September 1916 · 98th Expeditionary Force Number · p. 22",
-    "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22. Origin: State Library of Queensland OneSearch, digital item FL1776316. The portrait crop is an enhanced copy of the J. McGuire portrait on this same page (digital item FL2044822), identified by the family as James Peter McGuire I, Service No. 639.",
+    "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22. Origin: State Library of Queensland OneSearch, digital item FL1776316.",
     "external_url": "",
     "document_type": "Newspaper issue",
-    "war": "WWI",
-    "related_images": [
-      {
-        "source_id": "S009",
-        "label": "Enhanced portrait crop — J. McGuire",
-        "file": "assets/documents/james-peter-mcguire-1916-09-16.jpg",
-        "person": "James Peter McGuire I (Service No. 639)"
-      }
-    ]
+    "war": "WWI"
   },
   {
     "id": "S007",
@@ -120,7 +104,7 @@
     "external_url": "",
     "document_type": "Portrait",
     "war": "WWI",
-    "hidden_in_register": true
+    "hidden_in_register": false
   },
   {
     "id": "S009",
@@ -134,7 +118,7 @@
     "external_url": "",
     "document_type": "Portrait",
     "war": "WWI",
-    "hidden_in_register": true
+    "hidden_in_register": false
   },
   {
     "id": "S010",
