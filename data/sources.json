@@ -10,7 +10,8 @@
     "citation": "National Archives of Australia, series B2455, service record of Arthur William Townsend, service no. 194.",
     "external_url": "",
     "document_type": "Service record",
-    "war": "WWI"
+    "war": "WWI",
+    "source_class": "Primary"
   },
   {
     "id": "S002",
@@ -23,7 +24,8 @@
     "citation": "National Archives of Australia, series B2455, control symbol MCGUIRE J P, barcode 1945618, service record of James Peter McGuire, Service No. 639. Local digitised copy.",
     "external_url": "",
     "document_type": "Service record",
-    "war": "WWI"
+    "war": "WWI",
+    "source_class": "Primary"
   },
   {
     "id": "S003",
@@ -37,7 +39,8 @@
     "external_url": "https://www.awm.gov.au/collection/R2018275",
     "document_type": "Embarkation roll",
     "war": "WWI",
-    "external_label": "Open Australian War Memorial record"
+    "external_label": "Open Australian War Memorial record",
+    "source_class": "Primary"
   },
   {
     "id": "S004",
@@ -51,7 +54,8 @@
     "external_url": "https://www.awm.gov.au/collection/R1651642",
     "document_type": "Roll of Honour",
     "war": "WWI",
-    "external_label": "Open Australian War Memorial record"
+    "external_label": "Open Australian War Memorial record",
+    "source_class": "Primary"
   },
   {
     "id": "S005",
@@ -64,7 +68,8 @@
     "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23. Origin: State Library of Queensland OneSearch, digital item FL1775010.",
     "external_url": "",
     "document_type": "Newspaper issue",
-    "war": "WWI"
+    "war": "WWI",
+    "source_class": "Primary"
   },
   {
     "id": "S006",
@@ -77,7 +82,8 @@
     "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22. Origin: State Library of Queensland OneSearch, digital item FL1776316.",
     "external_url": "",
     "document_type": "Newspaper issue",
-    "war": "WWI"
+    "war": "WWI",
+    "source_class": "Primary"
   },
   {
     "id": "S007",
@@ -90,7 +96,8 @@
     "citation": "National Archives of Australia, series B883, control symbol NX47932, barcode 4635177, service record of Francis Kitchener Townsend. Local digitised copy.",
     "external_url": "",
     "document_type": "Service record",
-    "war": "WWII"
+    "war": "WWII",
+    "source_class": "Primary"
   },
   {
     "id": "S008",
@@ -104,7 +111,8 @@
     "external_url": "",
     "document_type": "Portrait",
     "war": "WWI",
-    "hidden_in_register": false
+    "hidden_in_register": false,
+    "source_class": "Primary"
   },
   {
     "id": "S009",
@@ -118,7 +126,8 @@
     "external_url": "",
     "document_type": "Portrait",
     "war": "WWI",
-    "hidden_in_register": false
+    "hidden_in_register": false,
+    "source_class": "Primary"
   },
   {
     "id": "S010",
@@ -131,7 +140,8 @@
     "citation": "Australian WWII Nominal Roll certificate for James Peter McGuire, service no. NX147243.",
     "external_url": "",
     "document_type": "Nominal Roll certificate",
-    "war": "WWII"
+    "war": "WWII",
+    "source_class": "Primary"
   },
   {
     "id": "S011",
@@ -144,7 +154,8 @@
     "citation": "Australian WWII Nominal Roll certificate for Owen Patrick McGuire, service no. NX73310.",
     "external_url": "",
     "document_type": "Nominal Roll certificate",
-    "war": "WWII"
+    "war": "WWII",
+    "source_class": "Primary"
   },
   {
     "id": "S012",
@@ -157,7 +168,8 @@
     "citation": "Australian WWII Nominal Roll certificate for Francis Kitchener Townsend, service no. NX47932.",
     "external_url": "",
     "document_type": "Nominal Roll certificate",
-    "war": "WWII"
+    "war": "WWII",
+    "source_class": "Primary"
   },
   {
     "id": "S013",
@@ -170,7 +182,8 @@
     "citation": "National Archives of Australia, series B883, control symbol NX73310, barcode 4654194, service record of Owen Patrick McGuire. Local digitised copy.",
     "external_url": "",
     "document_type": "Service record",
-    "war": "WWII"
+    "war": "WWII",
+    "source_class": "Primary"
   },
   {
     "id": "S014",
@@ -183,6 +196,7 @@
     "citation": "National Archives of Australia, series B883, control symbol NX147243, barcode 5644283, service record of James Peter McGuire. Local digitised copy.",
     "external_url": "",
     "document_type": "Service record",
-    "war": "WWII"
+    "war": "WWII",
+    "source_class": "Primary"
   }
 ]
