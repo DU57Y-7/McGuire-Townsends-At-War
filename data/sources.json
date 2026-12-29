@@ -158,5 +158,31 @@
     "external_url": "",
     "document_type": "Nominal Roll certificate",
     "war": "WWII"
+  },
+  {
+    "id": "S013",
+    "title": "Owen Patrick McGuire — Second World War service record",
+    "file": "assets/documents/NAA_ItemNumber4654194.pdf",
+    "people": [
+      "P005"
+    ],
+    "type": "National Archives of Australia · B883 · NX73310 · Barcode 4654194",
+    "citation": "National Archives of Australia, series B883, control symbol NX73310, barcode 4654194, service record of Owen Patrick McGuire. Local digitised copy.",
+    "external_url": "",
+    "document_type": "Service record",
+    "war": "WWII"
+  },
+  {
+    "id": "S014",
+    "title": "James Peter McGuire II — Second World War service record",
+    "file": "assets/documents/NAA_ItemNumber5644283.pdf",
+    "people": [
+      "P003"
+    ],
+    "type": "National Archives of Australia · B883 · NX147243 · Barcode 5644283",
+    "citation": "National Archives of Australia, series B883, control symbol NX147243, barcode 5644283, service record of James Peter McGuire. Local digitised copy.",
+    "external_url": "",
+    "document_type": "Service record",
+    "war": "WWII"
   }
 ]
