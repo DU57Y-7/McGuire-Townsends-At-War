@@ -48,3 +48,4 @@
 
 ## v1.3
 - Initial GitHub-ready website and research archive.
+\n\n## v1.10 — 29 December 2026\n- Made `data/sources.json` the authoritative source for person-to-source relationships; `build_data.py` now derives each person's linked source IDs and validates unique IDs and valid person references.\n- Added a Python build step to GitHub Pages deployment so the runtime `data.js` is regenerated from master JSON on every deployment.\n- Synchronised all six people with the 26 source records, preserving all source IDs and the current 21 primary / 5 secondary classifications.\n- Corrected P006 display name to Nell McGuire, retaining Ida Ellen Townsend as formal name; corrected P003's familiar-name wording to Nell.\n- Preserved existing medal assignments as researched family conclusions supported by family knowledge, service records and award correspondence.\n- Documented that Nell's source list is intentionally pending further civil and family records.\n

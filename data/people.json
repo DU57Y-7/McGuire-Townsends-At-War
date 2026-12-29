@@ -8,7 +8,11 @@
     "branch": "Townsend",
     "summary": "First World War Australian Imperial Force serviceman. His service record is the primary source for his enlistment and military history. He was the father of Ida Ellen Townsend.",
     "sources": [
-      "S001"
+      "S001",
+      "S023",
+      "S024",
+      "S025",
+      "S026"
     ],
     "ribbons": [
       [
@@ -45,7 +49,9 @@
       "S005",
       "S006",
       "S008",
-      "S009"
+      "S009",
+      "S015",
+      "S016"
     ],
     "ribbons": [
       [
@@ -88,7 +94,7 @@
     "conflict": "WWII",
     "relationship": "Husband of Ida Ellen Townsend",
     "branch": "McGuire",
-    "summary": "Second World War serviceman, Service No. NX147243. Born on 16 July 1917 at Lismore, New South Wales, according to his Nominal Roll certificate. He was the husband of Ida Ellen Townsend, known to the family as Nelly or Nel.",
+    "summary": "Second World War serviceman, Service No. NX147243. Born on 16 July 1917 at Lismore, New South Wales, according to his Nominal Roll certificate. He was the husband of Ida Ellen Townsend, known to the family as Nell.",
     "sources": [
       "S010",
       "S014"
@@ -171,7 +177,13 @@
     "summary": "Second World War serviceman, Service No. NX73310. He was the brother of James Peter McGuire II.",
     "sources": [
       "S011",
-      "S013"
+      "S013",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022"
     ],
     "ribbons": [
       [
@@ -200,15 +212,15 @@
   },
   {
     "id": "P006",
-    "name": "Ida Ellen (Nel) Townsend",
+    "name": "Nell McGuire",
     "formal_name": "Ida Ellen Townsend",
     "service_number": "—",
     "conflict": "FAMILY",
     "relationship": "Wife of James Peter McGuire II",
     "branch": "Townsend",
-    "summary": "Formally recorded as Ida Ellen Townsend and known to the family as Nelly or Nel. She was the wife of James Peter McGuire II.",
+    "summary": "Formally recorded as Ida Ellen Townsend and known to the family as Nell. Daughter of Arthur William Townsend and wife of James Peter McGuire II. Family relationships are recorded pending the addition of supporting civil and family sources.",
     "sources": [],
     "ribbons": [],
     "ribbon_assets": []
   }
-]
+]\n

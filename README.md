@@ -26,11 +26,11 @@ People use P001, P002, etc.; sources use S001, S002, etc. IDs are permanent and 
 - P002 is James Peter McGuire I, WWI, Service No. 639.
 - Both J. McGuire portraits in *The Queenslander* issues of 3 June and 16 September 1916 are identified by the family as P002.
 - P003 is the separate WWII James Peter McGuire, NX147243.
-- P006 is Nelly / Nel Townsend, formally recorded as Ida Ellen Townsend. Nelly / Nel is the name she was known by.
+- P006 is Nell McGuire, formally recorded as Ida Ellen Townsend. Nell is her familiar name; do not use Nelly.
 - Relationships are relative to James Peter McGuire and Ida Ellen (Nelly / Nel) McGuire. James and Nelly themselves have relationship value “—”.
 
 ## Editing data
-Edit the JSON master files in `data/`, then run `python build_data.py` to regenerate `data.js`. Keep award names and ribbon asset filenames in matching order. Source IDs are permanent and are never renumbered to follow book chronology.
+Edit the JSON master files in `data/`, then run `python build_data.py` to regenerate `data.js`. The source register's `people` arrays are authoritative for source-to-person links; the build script derives each person's `sources` array automatically and validates IDs. Do not manually maintain duplicate source-link lists. Keep award names and ribbon asset filenames in matching order. Source IDs are permanent and are never renumbered to follow book chronology.
 
 ## GitHub Pages
 The workflow in `.github/workflows/pages.yml` publishes the repository root on pushes to main. In Settings → Pages, set Build and deployment → Source to **GitHub Actions** if it is not already selected.
@@ -46,3 +46,4 @@ The two *Queenslander* pages are the primary source records (S005 and S006). Eac
 ## Local document assets
 
 The source register uses local paths under `assets/documents/` and `assets/newspapers/`. The repository must contain the files from the `mtw-assets-v1.10.zip` asset package at those exact paths for the links to resolve. The only intentionally external source links are the Australian War Memorial records.
+\n## Evidence and awards\n- The source register records primary/secondary classification for each source. Classify contemporaneous records and original documents as primary; later interpretation and research summaries as secondary.\n- Medal and award assignments are researched family conclusions based on family knowledge, service records and award correspondence. Preserve the current assignments; do not remove or downgrade them merely because each individual medal is not represented by a separate source-register entry. Add supporting source links as further records are catalogued.\n- Nell McGuire's civil and family sources are being gathered and will be added as they become available. An empty source list is a temporary research state, not a data error.\n
