@@ -31,19 +31,15 @@
   }
 
   function renderSources() {
-    const personId = sourcePersonFilter.value;
-    const war = sourceWarFilter.value;
-    const docType = sourceTypeFilter.value;
-    const filtered = SOURCES.filter(s => (!personId || s.people.includes(personId)) && (!war || s.war === war) && (!docType || s.document_type === docType));
-    sourceCount.textContent = `${filtered.length} of ${SOURCES.length} sources`;
+    const personId = sourcePersonFilter.value, war = sourceWarFilter.value, docType = sourceTypeFilter.value;
+    const visibleSources = SOURCES.filter(s => !s.hidden_in_register);
+    const filtered = visibleSources.filter(s => (!personId || s.people.includes(personId)) && (!war || s.war === war) && (!docType || s.document_type === docType));
+    sourceCount.textContent = `${filtered.length} of ${visibleSources.length} sources`;
     sourceList.innerHTML = filtered.map(s => {
       const names = s.people.map(id => { const p = PEOPLE.find(person => person.id === id); return p?.reference_name || p?.name; }).filter(Boolean);
-      const isPdf = /\.pdf($|\?)/i.test(s.file);
-      return `<article class="source-row">
-        <span class="source-ref">${esc(s.id)}</span>
-        <div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.document_type || s.type)} · ${esc(s.war || '')}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small></div>
-        <div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View source'} <span>↗</span></a>` : !s.external_url ? '<span class="source-open muted">Citation only</span>' : ''}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">${esc(s.external_label || "Open external source")} ↗</a>` : ''}</div>
-      </article>`;
+      const isPdf = /\\.pdf($|\\?)/i.test(s.file);
+      const related = (s.related_images || []).map(image => `<a href="${esc(image.file)}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;margin-top:12px;text-decoration:none;color:inherit"><img src="${esc(image.file)}" alt="${esc(image.label)}" style="width:64px;height:84px;object-fit:cover;border:0"><span><b>${esc(image.label)}</b><small style="display:block">${esc(image.person)}</small><small style="display:block">Enhanced copy of the portrait on this page</small></span></a>`).join('');
+      return `<article class="source-row"><span class="source-ref">${esc(s.id)}</span><div class="source-info"><h3>${esc(s.title)}</h3><p>${esc(s.document_type || s.type)} · ${esc(s.war || '')}${names.length ? ' · ' + esc(names.join(', ')) : ''}</p><small class="source-citation">${esc(s.citation || '')}</small>${related ? `<div style="display:flex;flex-wrap:wrap;gap:12px">${related}</div>` : ''}</div><div class="source-actions">${s.file ? `<a class="source-open" href="${esc(s.file)}" target="_blank" rel="noopener">${isPdf ? 'View document' : 'View full page'} <span>↗</span></a>` : !s.external_url ? '<span class="source-open muted">Citation only</span>' : ''}${s.external_url ? `<a class="source-open" href="${esc(s.external_url)}" target="_blank" rel="noopener">${esc(s.external_label || "Open external source")} ↗</a>` : ''}</div></article>`;
     }).join('');
   }
 
@@ -54,7 +50,7 @@
   function openProfile(id) {
     const p = PEOPLE.find(person => person.id === id);
     if (!p) return;
-    const linked = SOURCES.filter(s => (p.sources || []).includes(s.id));
+    const linked = SOURCES.filter(s => !s.hidden_in_register && (p.sources || []).includes(s.id));
     const awardList = awardDisplay(p);
     const awardRows = awardList.map(item => `<li>${item.award?.url
       ? `<a href="${esc(item.award.url)}" target="_blank" rel="noopener">${esc(item.name)}<span>↗</span></a>`
