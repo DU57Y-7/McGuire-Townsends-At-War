@@ -138,3 +138,11 @@ img{max-width:100%}
  .view-tab{padding:7px 8px;font-size:9px}
  .dialog-panel{padding-left:11px!important;padding-right:11px!important}
 }
+
+
+/* Consistent source action buttons */
+.source-actions .source-open{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 16px!important;background:var(--green);border:1px solid var(--green);border-radius:3px;color:#fff!important;font:700 11px/1.2 var(--sans);letter-spacing:.02em;text-decoration:none;white-space:nowrap;transition:background .15s ease,border-color .15s ease}
+.source-actions .source-open:hover{background:var(--green-2);border-color:var(--green-2);text-decoration:none}
+.source-actions .source-open span{color:inherit}
+.source-actions .source-open.muted{display:inline-block;background:transparent;border:0;color:var(--muted)!important;padding:0!important;font-weight:500}
+@media(max-width:900px){.source-actions .source-open{font-size:11px;padding:10px 14px!important}}
