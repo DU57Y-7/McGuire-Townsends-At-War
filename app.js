@@ -3,7 +3,8 @@
   const sourceList = document.getElementById('sourcesList');
   const dialog = document.getElementById('profileDialog');
   const profileContent = document.getElementById('profileContent');
-  const search = document.getElementById('searchPeople');
+  const nameSearch = document.getElementById('searchPeople');
+  const numberSearch = document.getElementById('searchServiceNumber');
   const filter = document.getElementById('conflictFilter');
   const count = document.getElementById('peopleCount');
   const sourcePersonFilter = document.getElementById('sourcePersonFilter');
@@ -16,10 +17,12 @@
   const sourceById = id => SOURCES.find(s => s.id === id);
 
   function renderPeople() {
-    const q = search.value.trim().toLowerCase();
+    const nameQuery = nameSearch.value.trim().toLowerCase();
+    const numberQuery = numberSearch.value.trim().toLowerCase();
     const f = filter.value;
     const found = PEOPLE.filter(p => (!f || p.conflict === f) &&
-      [p.name,p.id,p.service_number,p.relationship,p.branch].join(' ').toLowerCase().includes(q));
+      (!nameQuery || [p.name,p.reference_name,p.formal_name].filter(Boolean).join(' ').toLowerCase().includes(nameQuery)) &&
+      (!numberQuery || String(p.service_number || '').toLowerCase().includes(numberQuery)));
     count.textContent = `${found.length} ${found.length === 1 ? 'person' : 'people'}`;
     grid.innerHTML = found.map(p => `
       <a class="person-card" href="#person-${encodeURIComponent(p.id)}" data-person="${esc(p.id)}">
@@ -85,7 +88,7 @@
           <section class="profile-card"><p class="eyebrow">BIOGRAPHY</p><p class="biography">${esc(p.summary)}</p>
             <dl class="detail-list">${details.map(([k,v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
           </section>
-          ${(p.photos || []).length ? `<section class="profile-card"><div class="block-heading"><p class="eyebrow">PHOTOGRAPHIC RECORD</p><h3>Portraits under review</h3></div><div class="photo-gallery">${p.photos.map(photo => `<a href="${esc(photo.file)}" target="_blank" rel="noopener"><img src="${esc(photo.file)}" alt="${esc(photo.caption)}"><p>${esc(photo.caption)} · ${esc(photo.source)}</p></a>`).join('')}</div>${p.photo_note ? `<p class="photo-note">${esc(p.photo_note)}</p>` : ''}</section>` : ''}
+          ${(p.photos || []).length ? `<section class="profile-card portrait-links"><div class="block-heading"><p class="eyebrow">PHOTOGRAPHIC RECORD</p><h3>Portraits</h3></div>${p.photos.map(photo => `<a class="profile-source" href="${esc(photo.file)}" target="_blank" rel="noopener"><span class="source-ref">${esc(photo.source_id || 'Photo')}</span><span><b>${esc(photo.caption)}</b><small>Open portrait source</small></span><span class="out-arrow">↗</span></a>`).join('')}</section>` : ''}
           <section class="profile-card"><div class="block-heading"><p class="eyebrow">DOCUMENTARY RECORD</p><h3>Sources</h3></div>
             ${linked.length ? linked.map(s => { const href = s.file || s.external_url; return `<a class="profile-source" href="${esc(href || '#')}" ${href ? 'target="_blank" rel="noopener"' : ''}><span class="source-ref">${esc(s.id)}</span><span><b>${esc(s.title)}</b><small>${esc(s.document_type || s.type)}</small><small>${esc(s.citation || '')}</small></span>${href ? '<span class="out-arrow">↗</span>' : ''} </a>`; }).join('') : '<p class="muted">No source documents are currently linked.</p>'}
           </section>
@@ -141,7 +144,8 @@
     history.replaceState(null, '', view === 'sources' ? '#sources' : '#people');
     window.scrollTo({top:0,behavior:'smooth'});
   });
-  search.addEventListener('input', renderPeople);
+  nameSearch.addEventListener('input', renderPeople);
+  numberSearch.addEventListener('input', renderPeople);
   sourcePersonFilter.addEventListener('change', renderSources);
   sourceWarFilter.addEventListener('change', renderSources);
   sourceTypeFilter.addEventListener('change', renderSources);

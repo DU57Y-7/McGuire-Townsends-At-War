@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1.14">
+<link rel="stylesheet" href="style.css?v=1.15">
 </head>
 <body>
 <header class="site-header">
@@ -35,7 +35,8 @@
       <p>Browse the family members and open a profile for their history, awards and source documents.</p>
     </div>
     <div class="toolbar">
-      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchPeople" type="search" placeholder="Search a name or service number" autocomplete="off"></label>
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchPeople" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off"></label>
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchServiceNumber" type="search" placeholder="Search by service number" aria-label="Search by service number" autocomplete="off"></label>
       <select id="conflictFilter" aria-label="Filter by conflict"><option value="">All service</option><option value="WWI">First World War</option><option value="WWII">Second World War</option><option value="FAMILY">Family</option></select>
       <span id="peopleCount" class="result-count"></span>
     </div>
@@ -59,7 +60,7 @@
     <div id="profileContent"></div>
   </section>
 </div>
-<script src="data.js?v=1.14"></script>
-<script src="app.js?v=1.14"></script>
+<script src="data.js?v=1.15"></script>
+<script src="app.js?v=1.15"></script>
 </body>
 </html>

@@ -146,3 +146,9 @@ img{max-width:100%}
 .source-actions .source-open span{color:inherit}
 .source-actions .source-open.muted{display:inline-block;background:transparent;border:0;color:var(--muted)!important;padding:0!important;font-weight:500}
 @media(max-width:900px){.source-actions .source-open{font-size:11px;padding:10px 14px!important}}
+
+
+/* v1.15: separate People search fields */
+.people-section .toolbar .search-wrap{max-width:300px;flex:1 1 220px;min-width:190px}
+.people-section .toolbar .search-wrap input{min-width:0}
+@media(max-width:640px){.people-section .toolbar .search-wrap{grid-column:auto;max-width:none;min-width:0;width:100%}}
