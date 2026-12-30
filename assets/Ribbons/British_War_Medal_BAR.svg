@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="60" version="1.0">
+<path d="M0,0h218v60H0z" fill="#2c4fa9"/>
+<path d="M19,0v60h180V0z" fill="#182325"/>
+<path d="M33,0v60h152V0z" fill="#dadae1"/>
+<path d="M53,0v60h112V0z" fill="#ff9c1f"/>
+<path d="M109,0v60" fill="none" stroke-opacity=".4" stroke="#000" stroke-width="218" stroke-dasharray="2.07"/>
+<path d="M26,2.07v60M192,2.07v60" fill="none" stroke-opacity=".2" stroke="#fff" stroke-width="14" stroke-dasharray="2.07"/>
+</svg>
