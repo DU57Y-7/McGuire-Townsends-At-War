@@ -49,12 +49,12 @@
   },
   "distinguished-conduct-medal": {
     "title": "Distinguished Conduct Medal",
-    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/distinguished-conduct-medal",
+    "url": "https://en.wikipedia.org/wiki/Distinguished_Conduct_Medal",
     "ribbon_url": "assets/Ribbons/Ribbon_-_Distinguished_Conduct_Medal.png"
   },
   "military-medal": {
     "title": "Military Medal",
-    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/military-medal",
+    "url": "https://en.wikipedia.org/wiki/Military_Medal",
     "ribbon_url": "assets/Ribbons/UK_Military_Medal_ribbon.svg"
   }
 }
