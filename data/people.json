@@ -33,8 +33,7 @@
       "wwi-arthur-bwm",
       "wwi-arthur-victory"
     ],
-    "tier": 1,
-    "person_type": "military"
+    "tier": 1
   },
   {
     "id": "P002",
@@ -88,8 +87,7 @@
       }
     ],
     "photo_note": "Both enhanced portraits are crops from the two full newspaper pages listed as S005 and S006. The family identifies both as James Peter McGuire I (Service No. 639).",
-    "tier": 1,
-    "person_type": "military"
+    "tier": 1
   },
   {
     "id": "P003",
@@ -128,8 +126,7 @@
       "wwii-james-4"
     ],
     "reference_name": "James Peter McGuire II",
-    "tier": 1,
-    "person_type": "military"
+    "tier": 1
   },
   {
     "id": "P004",
@@ -172,8 +169,7 @@
       "wwii-francis-4",
       "wwii-francis-5"
     ],
-    "tier": 1,
-    "person_type": "military"
+    "tier": 1
   },
   {
     "id": "P005",
@@ -217,8 +213,7 @@
       "wwii-owen-3",
       "wwii-owen-4"
     ],
-    "tier": 1,
-    "person_type": "military"
+    "tier": 1
   },
   {
     "id": "P007",
@@ -258,8 +253,7 @@
       ]
     ],
     "ribbon_assets": [],
-    "tier": 2,
-    "person_type": "military"
+    "tier": 2
   },
   {
     "id": "P006",
@@ -275,7 +269,6 @@
     ],
     "ribbons": [],
     "ribbon_assets": [],
-    "tier": 1,
-    "person_type": "family_link"
+    "tier": 1
   }
 ]
