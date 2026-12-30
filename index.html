@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1.19">
+<link rel="stylesheet" href="style.css?v=1.21">
 </head>
 <body>
 <header class="site-header">
@@ -34,13 +34,27 @@
       <div><p class="eyebrow">THE SERVICE RECORD</p><h2>People</h2></div>
       <p>Browse the family members and open a profile for their history, awards and source documents.</p>
     </div>
-    <div class="toolbar">
-      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchPeople" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off"></label>
-      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchServiceNumber" type="search" placeholder="Search by service number" aria-label="Search by service number" autocomplete="off"></label>
-      <select id="conflictFilter" aria-label="Filter by conflict"><option value="">All service</option><option value="WWI">First World War</option><option value="WWII">Second World War</option><option value="FAMILY">Family</option></select>
-      <span id="peopleCount" class="result-count"></span>
+    <aside class="tier-guide" aria-label="Family inclusion tiers">
+      <div class="tier-guide-head"><div><p class="eyebrow">HOW PEOPLE ARE INCLUDED</p><h3>Family connection tiers</h3></div><span class="tier-guide-note">Connection, not military importance</span></div>
+      <div class="tier-guide-grid">
+        <div><b>Tier 1 · Core family</b><p>Direct bloodline of James Peter McGuire and Ida Ellen (Nell) Townsend.</p></div>
+        <div><b>Tier 2 · Spouses</b><p>Husbands and wives of core family members.</p></div>
+        <div><b>Tier 3 · Descendants &amp; cousins</b><p>Children, later descendants and cousins connected to the family.</p></div>
+        <div><b>Tier 4 · Extended family</b><p>Wider relatives connected through spouses and other family links.</p></div>
+      </div>
+    </aside>
+    <div class="people-filter-wrap">
+      <div class="toolbar">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchPeople" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off"></label>
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchServiceNumber" type="search" placeholder="Search by service number" aria-label="Search by service number" autocomplete="off"></label>
+        <select id="conflictFilter" aria-label="Filter by conflict"><option value="">All conflicts</option><option value="WWI">First World War</option><option value="WWII">Second World War</option><option value="FAMILY">Family only</option></select>
+        <select id="tierFilter" aria-label="Filter by family tier"><option value="">All family tiers</option><option value="1">Tier 1 · Core family</option><option value="2">Tier 2 · Spouses</option><option value="3">Tier 3 · Descendants &amp; cousins</option><option value="4">Tier 4 · Extended family</option></select>
+        <select id="personTypeFilter" aria-label="Filter by profile type"><option value="">Military &amp; family links</option><option value="military">Military service profiles</option><option value="family_link">Family link profiles</option></select>
+        <span id="peopleCount" class="result-count"></span>
+      </div>
+      <div class="people-filter-actions"><button id="clearPeopleFilters" class="clear-filters" type="button">Clear people filters</button></div>
     </div>
-    <div id="peopleGrid" class="people-grid" aria-live="polite"></div>
+    <div id="peopleGrid" aria-live="polite"></div>
   </section>
 
   <section class="source-section" id="sources" data-panel="sources" hidden>
@@ -61,6 +75,6 @@
   </section>
 </div>
 <script src="data.js?v=1.20"></script>
-<script src="app.js?v=1.20"></script>
+<script src="app.js?v=1.21"></script>
 </body>
 </html>
