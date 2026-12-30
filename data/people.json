@@ -32,7 +32,9 @@
       "wwi-arthur-star",
       "wwi-arthur-bwm",
       "wwi-arthur-victory"
-    ]
+    ],
+    "tier": 1,
+    "person_type": "military"
   },
   {
     "id": "P002",
@@ -85,7 +87,9 @@
         "source": "Grouped under S006 · State Library of Queensland OneSearch"
       }
     ],
-    "photo_note": "Both enhanced portraits are crops from the two full newspaper pages listed as S005 and S006. The family identifies both as James Peter McGuire I (Service No. 639)."
+    "photo_note": "Both enhanced portraits are crops from the two full newspaper pages listed as S005 and S006. The family identifies both as James Peter McGuire I (Service No. 639).",
+    "tier": 1,
+    "person_type": "military"
   },
   {
     "id": "P003",
@@ -123,7 +127,9 @@
       "wwii-james-3",
       "wwii-james-4"
     ],
-    "reference_name": "James Peter McGuire II"
+    "reference_name": "James Peter McGuire II",
+    "tier": 1,
+    "person_type": "military"
   },
   {
     "id": "P004",
@@ -165,7 +171,9 @@
       "wwii-francis-3",
       "wwii-francis-4",
       "wwii-francis-5"
-    ]
+    ],
+    "tier": 1,
+    "person_type": "military"
   },
   {
     "id": "P005",
@@ -208,7 +216,9 @@
       "wwii-owen-2",
       "wwii-owen-3",
       "wwii-owen-4"
-    ]
+    ],
+    "tier": 1,
+    "person_type": "military"
   },
   {
     "id": "P007",
@@ -247,7 +257,9 @@
         "victory-medal"
       ]
     ],
-    "ribbon_assets": []
+    "ribbon_assets": [],
+    "tier": 2,
+    "person_type": "military"
   },
   {
     "id": "P006",
@@ -262,6 +274,8 @@
       "S031"
     ],
     "ribbons": [],
-    "ribbon_assets": []
+    "ribbon_assets": [],
+    "tier": 1,
+    "person_type": "family_link"
   }
 ]
