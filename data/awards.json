@@ -2,42 +2,42 @@
   "1914-15-star": {
     "title": "1914–15 Star",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/1914-1915-star",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1914_Star_BAR.svg"
+    "ribbon_url": "assets/Ribbons/1914_Star_BAR.svg"
   },
   "british-war-medal-1914-20": {
     "title": "British War Medal 1914–20",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/british-war-medal-1914-20",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/British_War_Medal_BAR.svg"
+    "ribbon_url": "assets/Ribbons/British_War_Medal_BAR.svg"
   },
   "victory-medal": {
     "title": "Victory Medal",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/victory-medal",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Allied_Victory_Medal_BAR.svg"
+    "ribbon_url": "assets/Ribbons/Ribbon_-_Victory_Medal.png"
   },
   "1939-45-star": {
     "title": "1939–45 Star",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/1939-1945-star",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/39-45_Star_BAR.svg"
+    "ribbon_url": "assets/Ribbons/Ribbon_-_1939-45_Star.png"
   },
   "pacific-star": {
     "title": "Pacific Star",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/pacific-star",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pacific_Star_BAR.svg"
+    "ribbon_url": "assets/Ribbons/Pacific_Star_BAR.svg"
   },
   "defence-medal": {
     "title": "Defence Medal",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/defence-medal",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Defence_Medal_BAR.svg"
+    "ribbon_url": "assets/Ribbons/Defence_Medal_BAR.svg"
   },
   "war-medal-1939-1945": {
     "title": "War Medal 1939–1945",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/war-medal-1939-1945",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/War_Medal_39-45_BAR.svg"
+    "ribbon_url": "assets/Ribbons/War_Medal_39-45_BAR.svg"
   },
   "australia-service-medal-1939-1945": {
     "title": "Australia Service Medal 1939–1945",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/australia-service-medal-1939-1945",
-    "ribbon_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Australia_Service_Medal_1939-1945_BAR.svg"
+    "ribbon_url": "assets/Ribbons/Australia_Service_Medal_1939-1945_BAR.svg"
   },
   "australian-defence-medal": {
     "title": "Australian Defence Medal",
@@ -49,10 +49,12 @@
   },
   "distinguished-conduct-medal": {
     "title": "Distinguished Conduct Medal",
-    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/distinguished-conduct-medal"
+    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/distinguished-conduct-medal",
+    "ribbon_url": "assets/Ribbons/Ribbon_-_Distinguished_Conduct_Medal.png"
   },
   "military-medal": {
     "title": "Military Medal",
-    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/military-medal"
+    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/military-medal",
+    "ribbon_url": "assets/Ribbons/UK_Military_Medal_ribbon.svg"
   }
 }
