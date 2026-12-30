@@ -270,5 +270,21 @@
     "ribbons": [],
     "ribbon_assets": [],
     "tier": 1
+  },
+  {
+    "id": "P008",
+    "name": "Reginald A Toohey",
+    "reference_name": "Reginald A Toohey",
+    "service_number": "N438694",
+    "conflict": "WWII",
+    "relationship": "Husband of Ivy U Townsend",
+    "branch": "Townsend",
+    "summary": "Second World War serviceman, Service No. N438694. His National Archives of Australia service dossier records that he was born at Casino, New South Wales, on 25 October 1910, enlisted at Mallanganee on 9 September 1942, and served with 22 Battalion V.D.C. The dossier identifies Ivy Toohey as his wife and next of kin. No medals have yet been identified.",
+    "sources": [
+      "S032"
+    ],
+    "ribbons": [],
+    "ribbon_assets": [],
+    "tier": 2
   }
 ]

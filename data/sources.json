@@ -455,5 +455,19 @@
     "document_type": "Grave photograph",
     "war": "FAMILY",
     "source_class": "Primary"
+  },
+  {
+    "id": "S032",
+    "title": "Reginald A Toohey — Second World War service record",
+    "file": "assets/documents/NAA_ItemNumber6162252.pdf",
+    "people": [
+      "P008"
+    ],
+    "type": "National Archives of Australia · B884 · N438694 · Barcode 6162252",
+    "citation": "National Archives of Australia, series B884, control symbol N438694, barcode 6162252, nine-page service dossier of Reginald A Toohey, service no. N438694. The dossier records his date and place of birth, enlistment at Mallanganee, next of kin Ivy Toohey, and service details.",
+    "external_url": "",
+    "document_type": "Service record",
+    "war": "WWII",
+    "source_class": "Primary"
   }
 ]
