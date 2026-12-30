@@ -46,5 +46,13 @@
   "australian-service-medal-1945-75": {
     "title": "Australian Service Medal 1945–75",
     "url": "https://www.defence.gov.au/adf-members-families/honours-awards/australian-awards/australian-service-medal-1945-75"
+  },
+  "distinguished-conduct-medal": {
+    "title": "Distinguished Conduct Medal",
+    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/distinguished-conduct-medal"
+  },
+  "military-medal": {
+    "title": "Military Medal",
+    "url": "https://www.defence.gov.au/adf-members-families/honours-awards/imperial-awards/military-medal"
   }
 }
