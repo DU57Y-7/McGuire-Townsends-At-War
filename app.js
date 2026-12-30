@@ -6,6 +6,9 @@
   const nameSearch = document.getElementById('searchPeople');
   const numberSearch = document.getElementById('searchServiceNumber');
   const filter = document.getElementById('conflictFilter');
+  const tierFilter = document.getElementById('tierFilter');
+  const personTypeFilter = document.getElementById('personTypeFilter');
+  const clearPeopleFilters = document.getElementById('clearPeopleFilters');
   const count = document.getElementById('peopleCount');
   const sourcePersonFilter = document.getElementById('sourcePersonFilter');
   const sourceWarFilter = document.getElementById('sourceWarFilter');
@@ -18,24 +21,22 @@
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const sourceById = id => SOURCES.find(s => s.id === id);
 
+  const tierLabels = {1:'Core family',2:'Spouses',3:'Descendants & cousins',4:'Extended family'};
   function renderPeople() {
-    const nameQuery = nameSearch.value.trim().toLowerCase();
-    const numberQuery = numberSearch.value.trim().toLowerCase();
-    const f = filter.value;
-    const found = PEOPLE.filter(p => (!f || p.conflict === f) &&
-      (!nameQuery || [p.name,p.reference_name,p.formal_name].filter(Boolean).join(' ').toLowerCase().includes(nameQuery)) &&
-      (!numberQuery || String(p.service_number || '').toLowerCase().includes(numberQuery)));
-    found.sort((a, b) => Number(a.conflict === 'FAMILY') - Number(b.conflict === 'FAMILY'));
-    count.textContent = `${found.length} ${found.length === 1 ? 'person' : 'people'}`;
-    grid.innerHTML = found.map(p => `
-      <a class="person-card" href="#person-${encodeURIComponent(p.id)}" data-person="${esc(p.id)}">
-        <div class="card-top"><span class="person-id">${esc(p.id)}</span><span class="service-era">${p.conflict === 'WWI' ? '1914—1918' : p.conflict === 'WWII' ? '1939—1945' : 'FAMILY'}</span></div>
-        <h3>${esc(p.reference_name || p.name)}</h3>
-        <p class="card-number">${esc(p.service_number)}</p>
-        <div class="card-bottom"><span>${esc(p.relationship)}</span><span class="card-arrow">↗</span></div>
-      </a>`).join('') || '<div class="empty-state">No matching people found.</div>';
+    const nameQuery=nameSearch.value.trim().toLowerCase(), numberQuery=numberSearch.value.trim().toLowerCase();
+    const conflict=filter.value, tier=tierFilter.value, kind=personTypeFilter.value;
+    const found=PEOPLE.filter(p=>(!conflict||p.conflict===conflict)&&(!tier||String(p.tier)===tier)&&(!kind||p.person_type===kind)&&(!nameQuery||[p.name,p.reference_name,p.formal_name].filter(Boolean).join(' ').toLowerCase().includes(nameQuery))&&(!numberQuery||String(p.service_number||'').toLowerCase().includes(numberQuery)));
+    found.sort((a,b)=>a.person_type===b.person_type?a.tier-b.tier:a.person_type==='military'?-1:1);
+    count.textContent=`${found.length} ${found.length===1?'person':'people'}`;
+    const card=p=>`<a class="person-card" href="#person-${encodeURIComponent(p.id)}" data-person="${esc(p.id)}">
+      <div class="card-top"><span class="person-id">${esc(p.id)}</span><span class="service-era">${p.conflict==='WWI'?'1914—1918':p.conflict==='WWII'?'1939—1945':'FAMILY'}</span></div>
+      <h3>${esc(p.reference_name||p.name)}</h3><p class="card-number">${p.person_type==='military'?'Service no. '+esc(p.service_number):'Family connection'}</p>
+      <div class="person-tags"><span class="person-tag tier-tag">Tier ${p.tier} · ${esc(tierLabels[p.tier]||'Unassigned')}</span><span class="person-tag type-tag">${p.person_type==='military'?'Military service':'Family link'}</span></div>
+      <div class="card-bottom"><span>${esc(p.relationship)}</span><span class="card-arrow">↗</span></div></a>`;
+    const military=found.filter(p=>p.person_type==='military'), links=found.filter(p=>p.person_type==='family_link');
+    const group=(title,desc,items)=>items.length?`<section class="people-group"><div class="people-group-heading"><h3>${title}</h3><span>${items.length}</span></div><p>${desc}</p><div class="people-grid">${items.map(card).join('')}</div></section>`:'';
+    grid.innerHTML=group('Military service','Family members with recorded military service.',military)+group('Family connections','People included to show the relationships connecting the service stories.',links)||'<div class="empty-state">No matching people found.</div>';
   }
-
   function renderSources() {
     const personId = sourcePersonFilter.value, war = sourceWarFilter.value, docType = sourceTypeFilter.value, sourceClass = sourceClassFilter.value;
     const visibleSources = SOURCES.filter(s => !s.hidden_in_register);
@@ -79,11 +80,11 @@
     const rack = rows.map(row => `<div class="ribbon-row">${row.join('')}</div>`).join('');
     const details = [
       ['Service number', p.service_number], ['Conflict', p.conflict === 'WWI' ? 'First World War' : p.conflict === 'WWII' ? 'Second World War' : 'Family profile'],
-      ['Family relationship', p.relationship], ['Family branch', p.branch], ['Archive ID', p.id]
+      ['Family relationship', p.relationship], ['Family tier', `Tier ${p.tier} — ${tierLabels[p.tier] || 'Unassigned'}`], ['Profile type', p.person_type === 'military' ? 'Military service' : 'Family link'], ['Family branch', p.branch], ['Archive ID', p.id]
     ];
     if (p.formal_name) details.splice(1, 0, ['Formal name in some records', p.formal_name]);
     profileContent.innerHTML = `
-      <div class="profile-kicker">${esc(p.branch)} FAMILY · ${esc(p.conflict === 'FAMILY' ? 'FAMILY PROFILE' : p.conflict)}</div>
+      <div class="profile-kicker">${esc(p.branch)} FAMILY · TIER ${p.tier} · ${p.person_type === 'military' ? 'MILITARY SERVICE' : 'FAMILY LINK'}</div>
       <h2 id="profileName">${esc(p.name)}</h2>
       <p class="profile-subtitle">${esc(p.relationship)} <span>·</span> ${esc(p.service_number)}</p>
       <div class="profile-columns">
@@ -147,8 +148,6 @@
     history.replaceState(null, '', view === 'sources' ? '#sources' : '#people');
     window.scrollTo({top:0,behavior:'smooth'});
   });
-  nameSearch.addEventListener('input', renderPeople);
-  numberSearch.addEventListener('input', renderPeople);
   sourcePersonFilter.addEventListener('change', renderSources);
   sourceWarFilter.addEventListener('change', renderSources);
   sourceTypeFilter.addEventListener('change', renderSources);
@@ -161,6 +160,9 @@
     renderSources();
   });
   filter.addEventListener('change', renderPeople);
+  tierFilter.addEventListener('change', renderPeople);
+  personTypeFilter.addEventListener('change', renderPeople);
+  clearPeopleFilters.addEventListener('click', () => { nameSearch.value=''; numberSearch.value=''; filter.value=''; tierFilter.value=''; personTypeFilter.value=''; renderPeople(); });
   window.addEventListener('hashchange', () => {
     if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));
   });
