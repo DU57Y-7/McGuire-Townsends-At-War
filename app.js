@@ -34,6 +34,20 @@
       <div class="card-bottom"><span>${esc(p.relationship)}</span><span class="card-arrow">↗</span></div></a>`;
     grid.innerHTML=found.length ? '<div class="people-grid">'+found.map(card).join('')+'</div>' : '<div class="empty-state">No matching people found.</div>';
   }
+  function updateSourcePersonOptions() {
+    const war = sourceWarFilter.value;
+    const relevantIds = new Set(SOURCES
+      .filter(s => !s.hidden_in_register && (!war || s.war === war))
+      .flatMap(s => s.people || []));
+    const currentPerson = sourcePersonFilter.value;
+    const relevantPeople = PEOPLE
+      .filter(p => relevantIds.has(p.id))
+      .sort((a, b) => (a.reference_name || a.name).localeCompare(b.reference_name || b.name));
+    sourcePersonFilter.innerHTML = '<option value="">All people</option>' +
+      relevantPeople.map(p => `<option value="${esc(p.id)}">${esc(p.reference_name || p.name)} · ${esc(p.service_number || 'Family member')}</option>`).join('');
+    sourcePersonFilter.value = relevantIds.has(currentPerson) ? currentPerson : '';
+  }
+
   function renderSources() {
     const personId = sourcePersonFilter.value, war = sourceWarFilter.value, docType = sourceTypeFilter.value, sourceClass = sourceClassFilter.value;
     const visibleSources = SOURCES.filter(s => !s.hidden_in_register);
@@ -146,7 +160,10 @@
     window.scrollTo({top:0,behavior:'smooth'});
   });
   sourcePersonFilter.addEventListener('change', renderSources);
-  sourceWarFilter.addEventListener('change', renderSources);
+  sourceWarFilter.addEventListener('change', () => {
+    updateSourcePersonOptions();
+    renderSources();
+  });
   sourceTypeFilter.addEventListener('change', renderSources);
   sourceClassFilter.addEventListener('change', renderSources);
   clearSourceFilters.addEventListener('click', () => {
@@ -156,6 +173,8 @@
     sourceClassFilter.value = '';
     renderSources();
   });
+  nameSearch.addEventListener('input', renderPeople);
+  numberSearch.addEventListener('input', renderPeople);
   filter.addEventListener('change', renderPeople);
   tierFilter.addEventListener('change', renderPeople);
   clearPeopleFilters.addEventListener('click', () => { nameSearch.value=''; numberSearch.value=''; filter.value=''; tierFilter.value=''; renderPeople(); });
@@ -163,7 +182,7 @@
     if (location.hash.startsWith('#person-')) openProfile(decodeURIComponent(location.hash.slice(8)));
   });
 
-  sourcePersonFilter.innerHTML += PEOPLE.map(p => `<option value="${esc(p.id)}">${esc(p.reference_name || p.name)} · ${esc(p.service_number)}</option>`).join('');
+  updateSourcePersonOptions();
   sourceTypeFilter.innerHTML += [...new Set(SOURCES.flatMap(s => [s.document_type, ...(s.additional_categories || [])]).filter(Boolean))].sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
   renderPeople();
   renderSources();
