@@ -394,7 +394,7 @@
   {
     "id": "S028",
     "title": "John Thomas Bentley — grave photograph, Casino General Cemetery",
-    "file": "",
+    "file": "assets/photos/john-thomas-bentley-grave.jpg",
     "people": [
       "P007"
     ],
@@ -433,6 +433,21 @@
     "external_label": "Open Trove newspaper item",
     "document_type": "Newspaper article",
     "war": "WWI",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S031",
+    "title": "Ida Ellen “Nell” McGuire and James Peter “Jim” McGuire — shared grave photograph",
+    "file": "assets/photos/ida-james-mcguire-grave.jpg",
+    "people": [
+      "P006",
+      "P003"
+    ],
+    "type": "Family-supplied photograph of the physical shared grave and headstone",
+    "citation": "Family-supplied photograph of the physical shared grave and headstone for Ida Ellen “Nell” McGuire and James Peter “Jim” McGuire. The inscription records Nell as a loving wife and mother and Jim as a loving husband and father, with their names and dates of death. Any accompanying screenshot or online memorial details are supplementary description for this same physical photographic evidence and are not catalogued as a separate source.",
+    "external_url": "",
+    "document_type": "Grave photograph",
+    "war": "FAMILY",
     "source_class": "Primary"
   }
 ]
