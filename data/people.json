@@ -222,5 +222,44 @@
     "sources": [],
     "ribbons": [],
     "ribbon_assets": []
+  },
+  {
+    "id": "P007",
+    "name": "John Thomas Bentley",
+    "reference_name": "John Thomas Bentley",
+    "service_number": "664",
+    "conflict": "WWI",
+    "relationship": "Husband of Eva Elizabeth Bentley (née Townsend); brother-in-law of Arthur William Townsend",
+    "branch": "Townsend",
+    "summary": "First World War Australian Imperial Force serviceman, Service No. 664. Born at Casino, New South Wales, on 1 September 1886, and enlisted at Casino on 1 September 1914. Served with the 9th Battalion. His service dossier records the Military Medal and Distinguished Conduct Medal; the family records his campaign awards as the 1914–15 Star, British War Medal and Victory Medal. Husband of Eva Elizabeth Bentley (née Townsend), sister of Arthur William Townsend.",
+    "sources": [
+      "S027",
+      "S028",
+      "S029",
+      "S030"
+    ],
+    "ribbons": [
+      [
+        "Distinguished Conduct Medal",
+        "distinguished-conduct-medal"
+      ],
+      [
+        "Military Medal",
+        "military-medal"
+      ],
+      [
+        "1914–15 Star",
+        "1914-15-star"
+      ],
+      [
+        "British War Medal 1914–20",
+        "british-war-medal-1914-20"
+      ],
+      [
+        "Victory Medal",
+        "victory-medal"
+      ]
+    ],
+    "ribbon_assets": []
   }
-]\n
+]

@@ -25,6 +25,7 @@
     const found = PEOPLE.filter(p => (!f || p.conflict === f) &&
       (!nameQuery || [p.name,p.reference_name,p.formal_name].filter(Boolean).join(' ').toLowerCase().includes(nameQuery)) &&
       (!numberQuery || String(p.service_number || '').toLowerCase().includes(numberQuery)));
+    found.sort((a, b) => Number(a.conflict === 'FAMILY') - Number(b.conflict === 'FAMILY'));
     count.textContent = `${found.length} ${found.length === 1 ? 'person' : 'people'}`;
     grid.innerHTML = found.map(p => `
       <a class="person-card" href="#person-${encodeURIComponent(p.id)}" data-person="${esc(p.id)}">

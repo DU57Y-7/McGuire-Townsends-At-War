@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.11 — 30 December 2026
+- Added P007 John Thomas Bentley (AIF Service No. 664), his Townsend family connection, and five family-confirmed awards.
+- Added catalogue entries for his NAA service dossier, physical grave photograph, supplied Daily Telegraph article and Trove newspaper item; the Find a Grave screenshot is supporting detail for the grave photograph, not a separate source.
+- Ensured family-only profiles such as Nell remain at the end of the People list when further service profiles are added.
+
+
 ## v1.9 — 29 December 2026
 - Added I / II identifiers to the two James Peter McGuire cards and source-person filter labels only; profile headings continue to show James Peter McGuire.
 - Removed all external source links except the two Australian War Memorial records (embarkation roll and Roll of Honour).
@@ -48,4 +54,4 @@
 
 ## v1.3
 - Initial GitHub-ready website and research archive.
-\n\n## v1.10 — 29 December 2026\n- Made `data/sources.json` the authoritative source for person-to-source relationships; `build_data.py` now derives each person's linked source IDs and validates unique IDs and valid person references.\n- Added a Python build step to GitHub Pages deployment so the runtime `data.js` is regenerated from master JSON on every deployment.\n- Synchronised all six people with the 26 source records, preserving all source IDs and the current 21 primary / 5 secondary classifications.\n- Corrected P006 display name to Nell McGuire, retaining Ida Ellen Townsend as formal name; corrected P003's familiar-name wording to Nell.\n- Preserved existing medal assignments as researched family conclusions supported by family knowledge, service records and award correspondence.\n- Documented that Nell's source list is intentionally pending further civil and family records.\n
+\n\n## v1.10 — 29 December 2026\n- Made `data/sources.json` the authoritative source for person-to-source relationships; `build_data.py` now derives each person's linked source IDs and validates unique IDs and valid person references.\n- Added a Python build step to GitHub Pages deployment so the runtime `data.js` is regenerated from master JSON on every deployment.\n- Synchronised all six people with the 26 source records, preserving all source IDs and the current 21 primary / 5 secondary classifications.\n- Corrected P006 display name to Nell McGuire, retaining Ida Ellen Townsend as formal name; corrected P003's familiar-name wording to Nell.\n- Preserved existing medal assignments as researched family conclusions supported by family knowledge, service records and award correspondence.\n- Documented that Nell's source list is intentionally pending further civil and family records.

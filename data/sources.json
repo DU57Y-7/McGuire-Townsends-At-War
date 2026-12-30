@@ -376,5 +376,63 @@
     "document_type": "Personnel database entry",
     "war": "WWI",
     "source_class": "Secondary"
+  },
+  {
+    "id": "S027",
+    "title": "John Thomas Bentley — First World War service record",
+    "file": "",
+    "people": [
+      "P007"
+    ],
+    "type": "National Archives of Australia · B2455 · Service No. 664 · Barcode 3074473",
+    "citation": "National Archives of Australia, series B2455, control symbol BENTLEY J T, barcode 3074473, service dossier of John Thomas Bentley, service no. 664, 34 pages. Digitised copy supplied by the family. The file includes his attestation, service and casualty forms, and award correspondence.",
+    "external_url": "",
+    "document_type": "Service record",
+    "war": "WWI",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S028",
+    "title": "John Thomas Bentley — grave photograph, Casino General Cemetery",
+    "file": "",
+    "people": [
+      "P007"
+    ],
+    "type": "Family-supplied photograph of the physical grave and headstone",
+    "citation": "Photograph supplied by the family, showing the physical grave and headstone of John Thomas Bentley at Casino General Cemetery. The accompanying Find a Grave screenshot (Memorial ID 123784326) is retained as descriptive and location detail for this same photographic evidence, not catalogued as a separate source. The headstone inscription is visible in the photograph.",
+    "external_url": "",
+    "document_type": "Grave photograph",
+    "war": "FAMILY",
+    "source_class": "Primary"
+  },
+  {
+    "id": "S029",
+    "title": "Courage left unsung: John Bentley’s bravery during WWI — The Daily Telegraph",
+    "file": "",
+    "people": [
+      "P007"
+    ],
+    "type": "The Daily Telegraph · Lismore / Northern NSW",
+    "citation": "The Daily Telegraph, “Courage left unsung: John Bentley’s bravery during WWI”. Article URL supplied by the family. Modern retrospective account; use as secondary context alongside the original service dossier and gazetted award records.",
+    "external_url": "https://www.dailytelegraph.com.au/news/nsw/lismore/courage-left-unsung-john-bentleys-bravery-during-wwi/news-story/735fdd2c30d5864050c90fe92a8522cd",
+    "external_label": "Open The Daily Telegraph article",
+    "document_type": "Newspaper article",
+    "war": "WWI",
+    "source_class": "Secondary"
+  },
+  {
+    "id": "S030",
+    "title": "Trove newspaper article — John Thomas Bentley",
+    "file": "",
+    "people": [
+      "P007"
+    ],
+    "type": "Trove · digitised contemporary newspaper item · article 94659531",
+    "citation": "Trove digitised newspaper article, item 94659531, URL supplied by the family. Contemporary newspaper evidence; full text and printed issue details should be transcribed from the item when accessible.",
+    "external_url": "https://trove.nla.gov.au/newspaper/article/94659531",
+    "external_label": "Open Trove newspaper item",
+    "document_type": "Newspaper article",
+    "war": "WWI",
+    "source_class": "Primary"
   }
 ]
