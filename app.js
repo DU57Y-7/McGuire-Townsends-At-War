@@ -37,7 +37,7 @@
   function renderSources() {
     const personId = sourcePersonFilter.value, war = sourceWarFilter.value, docType = sourceTypeFilter.value, sourceClass = sourceClassFilter.value;
     const visibleSources = SOURCES.filter(s => !s.hidden_in_register);
-    const filtered = visibleSources.filter(s => (!personId || s.people.includes(personId)) && (!war || s.war === war) && (!docType || s.document_type === docType) && (!sourceClass || s.source_class === sourceClass));
+    const filtered = visibleSources.filter(s => (!personId || s.people.includes(personId)) && (!war || s.war === war) && (!docType || s.document_type === docType || (s.additional_categories || []).includes(docType)) && (!sourceClass || s.source_class === sourceClass));
     sourceCount.textContent = `${filtered.length} of ${visibleSources.length} sources`;
     sourceList.innerHTML = filtered.map(s => {
       const names = s.people.map(id => { const p = PEOPLE.find(person => person.id === id); return p?.reference_name || p?.name; }).filter(Boolean);
@@ -164,7 +164,7 @@
   });
 
   sourcePersonFilter.innerHTML += PEOPLE.map(p => `<option value="${esc(p.id)}">${esc(p.reference_name || p.name)} · ${esc(p.service_number)}</option>`).join('');
-  sourceTypeFilter.innerHTML += [...new Set(SOURCES.map(s => s.document_type).filter(Boolean))].sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  sourceTypeFilter.innerHTML += [...new Set(SOURCES.flatMap(s => [s.document_type, ...(s.additional_categories || [])]).filter(Boolean))].sort().map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
   renderPeople();
   renderSources();
   if (location.hash === '#sources' || location.hash === '#people') {

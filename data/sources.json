@@ -67,7 +67,7 @@
     "type": "The Queenslander · 3 June 1916 · 84th Expeditionary Force Number · p. 23",
     "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 3 June 1916, 84th Expeditionary Force Number, p. 23. Origin: State Library of Queensland OneSearch, digital item FL1775010.",
     "external_url": "",
-    "document_type": "Newspaper issue",
+    "document_type": "Newspaper archive",
     "war": "WWI",
     "source_class": "Primary"
   },
@@ -81,7 +81,7 @@
     "type": "The Queenslander · 16 September 1916 · 98th Expeditionary Force Number · p. 22",
     "citation": "State Library of Queensland, digitised newspaper image, The Queenslander, 16 September 1916, 98th Expeditionary Force Number, p. 22. Origin: State Library of Queensland OneSearch, digital item FL1776316.",
     "external_url": "",
-    "document_type": "Newspaper issue",
+    "document_type": "Newspaper archive",
     "war": "WWI",
     "source_class": "Primary"
   },
@@ -112,7 +112,10 @@
     "document_type": "Portrait",
     "war": "WWI",
     "hidden_in_register": false,
-    "source_class": "Primary"
+    "source_class": "Primary",
+    "additional_categories": [
+      "Newspaper archive"
+    ]
   },
   {
     "id": "S009",
@@ -127,7 +130,10 @@
     "document_type": "Portrait",
     "war": "WWI",
     "hidden_in_register": false,
-    "source_class": "Primary"
+    "source_class": "Primary",
+    "additional_categories": [
+      "Newspaper archive"
+    ]
   },
   {
     "id": "S010",
@@ -269,7 +275,7 @@
     "citation": "The Daily Telegraph, “Centaur wreck photos overwhelm”. Article URL supplied by the family. The article could not be independently opened during cataloguing; retain the supplied link and review the full article text when available.",
     "external_url": "https://www.dailytelegraph.com.au/news/nsw/lismore/centaur-wreck-photos-overwhelm/news-story/893f671c25cfcdb9985b009413d26236",
     "external_label": "Open The Daily Telegraph article",
-    "document_type": "Newspaper article",
+    "document_type": "Digital article",
     "war": "WWII",
     "source_class": "Secondary"
   },
@@ -284,7 +290,7 @@
     "citation": "Byron Bay Historical Society, “Private Kevin Francis Hogan and Private Owen Patrick McGuire”, The Echo, 22 April 2025. A modern historical article discussing Owen's Northern Rivers background, enlistment, AASC service and loss aboard Centaur. It also reports family and local-history details; treat these as secondary interpretation and trace individual claims to contemporary or official records where possible.",
     "external_url": "https://www.echo.net.au/2025/04/private-kevin-francis-hogan-and-private-owen-patrick-mcguire/",
     "external_label": "Open The Echo article",
-    "document_type": "Historical article",
+    "document_type": "Digital article",
     "war": "WWII",
     "source_class": "Secondary"
   },
@@ -299,7 +305,7 @@
     "citation": "The Northern Star, newspaper clipping headed “Memorial”, supplied link to Newspapers.com clipping ID 196398819. The clipping page was blocked from direct inspection during cataloguing; confirm the printed date and transcribe its full wording from the clipping before relying on details not independently corroborated.",
     "external_url": "https://www.newspapers.com/article/the-northern-star-memorial/196398819/",
     "external_label": "Open Newspapers.com clipping",
-    "document_type": "Newspaper clipping",
+    "document_type": "Newspaper archive",
     "war": "WWII",
     "source_class": "Primary"
   },
@@ -416,7 +422,7 @@
     "citation": "The Daily Telegraph, “Courage left unsung: John Bentley’s bravery during WWI”. Article URL supplied by the family. Modern retrospective account; use as secondary context alongside the original service dossier and gazetted award records.",
     "external_url": "https://www.dailytelegraph.com.au/news/nsw/lismore/courage-left-unsung-john-bentleys-bravery-during-wwi/news-story/735fdd2c30d5864050c90fe92a8522cd",
     "external_label": "Open The Daily Telegraph article",
-    "document_type": "Newspaper article",
+    "document_type": "Digital article",
     "war": "WWI",
     "source_class": "Secondary"
   },
@@ -431,7 +437,7 @@
     "citation": "Trove digitised newspaper article, item 94659531, URL supplied by the family. Contemporary newspaper evidence; full text and printed issue details should be transcribed from the item when accessible.",
     "external_url": "https://trove.nla.gov.au/newspaper/article/94659531",
     "external_label": "Open Trove newspaper item",
-    "document_type": "Newspaper article",
+    "document_type": "Newspaper archive",
     "war": "WWI",
     "source_class": "Primary"
   },
